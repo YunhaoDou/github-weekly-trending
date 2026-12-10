@@ -3,7 +3,7 @@
 [![Update](https://github.com/YunhaoDou/github-weekly-trending/actions/workflows/update.yml/badge.svg)](https://github.com/YunhaoDou/github-weekly-trending/actions/workflows/update.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-> **Last updated**: 2026-12-09 10:23 UTC  
+> **Last updated**: 2026-12-10 13:43 UTC  
 > Top GitHub repositories by **stars gained in the past week**, ranked overall, by language, and by project type.
 
 Sourced from `github.com/trending?since=weekly` (overall + 14 language pages). Updated daily by GitHub Actions. Methodology in [docs/how-it-works.md](docs/how-it-works.md).
@@ -21,106 +21,106 @@ Sourced from `github.com/trending?since=weekly` (overall + 14 language pages). U
 
 | Rank | Repository | +Week | Total | Language | Category | Description |
 |:---:|:---|:---:|:---:|:---:|:---:|:---|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | +17137 | 168.1k | `TypeScript` | CLI / DevTool | Orca lets you run a fleet of bots with your own subscription (e.g. Cl… |
-| 2 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | +8036 | 58.3k | `C++` | AI / ML | Big AI models on any consumer hardware: one-click install for Windows… |
-| 3 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | +7394 | 10.3k | `Python` | LLM / Agent | Agent skill: design any process, idea, or problem into an ICM workspa… |
-| 4 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | +7273 | 137.9k | — | Learning Resource | A collection of DESIGN.md files analysis by popular brand design syst… |
-| 5 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | +6593 | 35.2k | `Go` | LLM / Agent | ARTEX: AI autonomous penetration testing system. Self-hosted, model-a… |
-| 6 | [mattpocock/skills](https://github.com/mattpocock/skills) | +5994 | 343.3k | `Shell` | LLM / Agent | Skills for Real Engineers. Straight from my .agents directory. |
-| 7 | [thesysdev/openui](https://github.com/thesysdev/openui) | +5688 | 21.9k | `TypeScript` | LLM / Agent | The Open Standard for Generative UI |
-| 8 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | +5551 | 36.9k | `Python` | LLM / Agent | A Claude Code skill bundle for bug hunting and external red-team work… |
-| 9 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | +5277 | 319.8k | `JavaScript` | LLM / Agent | The agent harness performance optimization system. Skills, instincts,… |
-| 10 | [obra/superpowers](https://github.com/obra/superpowers) | +4770 | 335.2k | `Shell` | AI / ML | An agentic skills framework & software development methodology that w… |
-| 11 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | +4283 | 106.5k | `JavaScript` | LLM / Agent | Turn any idea, plan, or codebase into an interactive diagram or one-p… |
-| 12 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | +3943 | 81.0k | `HTML` | LLM / Agent | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Curs… |
-| 13 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | +3692 | 82.6k | `Python` | CLI / DevTool | The #1 agentic social search engine. AI agent skill that researches a… |
-| 14 | [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) | +3384 | 6.5k | `Rust` | Game / Graphics | programmatic video rendering framework that is actually fast |
-| 15 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | +3360 | 23.5k | `Python` | LLM / Agent | AutoClip｜The open-source OpusClip alternative — local-first AI clippi… |
-| 16 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | +3172 | 13.9k | `Rust` | AI / ML | Open source inference engine that spreads models across your GPU, RAM… |
-| 17 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | +2843 | 78.3k | `Python` | LLM / Agent | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 … |
-| 18 | [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | +2514 | 12.9k | `C++` | LLM / Agent | A lightweight, cross-platform remote desktop software with support fo… |
-| 19 | [Infisical/infisical](https://github.com/Infisical/infisical) | +2408 | 33.4k | `TypeScript` | DevOps / Infra | Infisical is the open-source platform for securing secrets, certifica… |
-| 20 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | +2300 | 22.4k | `Python` | Other | — |
-| 21 | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | +2245 | 65.7k | `Python` | CLI / DevTool | A skill to stop your coding agent from burying the answer. ADHD-frien… |
-| 22 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | +2222 | 17.5k | `TypeScript` | LLM / Agent | A library of Agent Skills designed to work with the Stitch MCP server… |
-| 23 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | +2125 | 62.5k | `TypeScript` | LLM / Agent | Chrome DevTools for coding agents |
-| 24 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | +2043 | 9.4k | `Python` | Security | Autonomous Hacking Agent for Red Team |
-| 25 | [p-e-w/heretic](https://github.com/p-e-w/heretic) | +1942 | 46.5k | `Python` | LLM / Agent | Training-free language model modification: Remove censorship, suppres… |
-| 26 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | +1907 | 82.7k | `Python` | LLM / Agent | Local UI to run and train LLMs and diffusion models. Supports GGUF, M… |
-| 27 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | +1879 | 4.8k | `C++` | Other | Local inference engine optimized for NVIDIA Blackwell |
-| 28 | [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame) | +1874 | 5.9k | `TypeScript` | Game / Graphics | The open-source studio for making games with AI. Your own one-person … |
-| 29 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | +1848 | 57.5k | `Shell` | LLM / Agent | Teach your agent to use Obsidian and open formats including Markdown,… |
-| 30 | [cursor/plugins](https://github.com/cursor/plugins) | +1782 | 22.7k | `TypeScript` | Other | Cursor plugin specification and official plugins |
-| 31 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | +1672 | 134.2k | `Rust` | Mobile | An open-source remote desktop application designed for self-hosting, … |
-| 32 | [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) | +1596 | 5.3k | `Kotlin` | Other | A modern, cool, sleek music player. made with <3 |
-| 33 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | +1536 | 198.6k | `Go` | Learning Resource | A curated list of awesome Go frameworks, libraries and software |
-| 34 | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | +1525 | 82.7k | `TypeScript` | Web Framework | There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) i… |
-| 35 | [trycua/cua](https://github.com/trycua/cua) | +1522 | 35.2k | `Rust` | LLM / Agent | Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, … |
-| 36 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | +1486 | 92.2k | `C++` | Security | Bitcoin Core integration/staging tree |
-| 37 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | +1484 | 65.3k | `JavaScript` | LLM / Agent | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO… |
-| 38 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | +1255 | 173.8k | `Shell` | LLM / Agent | A complete AI agency at your fingertips - From frontend wizards to Re… |
-| 39 | [iptv-org/iptv](https://github.com/iptv-org/iptv) | +1200 | 146.3k | `TypeScript` | Learning Resource | Collection of publicly available IPTV channels from all over the world |
-| 40 | [tailscale/tailcat](https://github.com/tailscale/tailcat) | +1174 | 12.4k | `Go` | Other | like netcat, but over Tailscale's data plane, without Tailscale's con… |
-| 41 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | +1143 | 33.0k | `JavaScript` | LLM / Agent | Make Any Website your CLI & automate your logged-in Chrome for AI age… |
-| 42 | [Ryze-AI-Adgent/open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) | +1103 | 11.8k | `Shell` | LLM / Agent | Claude skills for SEO audits, keyword research, rank tracking, and AI… |
-| 43 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | +1051 | 4.0k | `TypeScript` | Web Framework | Self-hostable CRM template for WhatsApp — shared inbox, contacts, sal… |
-| 44 | [jundot/omlx](https://github.com/jundot/omlx) | +1007 | 25.2k | `Python` | LLM / Agent | LLM inference server with continuous batching & SSD caching for Apple… |
-| 45 | [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) | +934 | 29.4k | `Go` | Mobile | A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u… |
-| 46 | [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) | +821 | 3.3k | `Kotlin` | Mobile | Made for listening, not logging in. Levyra is an open-source music pl… |
-| 47 | [anthropics/formal-math](https://github.com/anthropics/formal-math) | +804 | 2.3k | `Lean` | Other | — |
-| 48 | [coollabsio/coolify](https://github.com/coollabsio/coolify) | +676 | 68.1k | `PHP` | Database / Storage | An open-source, self-hostable PaaS alternative to Vercel, Heroku & Ne… |
-| 49 | [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next) | +676 | 3.4k | `Kotlin` | Data / Analytics | A feature-rich Shizuku fork with improved setup, reliability, UI, and… |
-| 50 | [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | +604 | 4.3k | `Go` | LLM / Agent | The cross-harness, self-improving memory layer for AI agents. Join ou… |
-| 51 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | +567 | 120.5k | `Swift` | Learning Resource |  This project is dedicated to collecting high-quality macOS software… |
-| 52 | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | +554 | 43.8k | `Python` | Web Framework | A community-maintained Python framework for creating mathematical ani… |
-| 53 | [incoai/splash](https://github.com/incoai/splash) | +531 | 3.7k | `C++` | LLM / Agent | A local inference engine for Apple silicon, built around the model. |
-| 54 | [aimod-cc/Agent2API](https://github.com/aimod-cc/Agent2API) | +496 | 3.5k | `Rust` | DevOps / Infra | Local AI routing gateway with Agent client takeover — reuse existing … |
-| 55 | [yuaotian/antigravity-proxy](https://github.com/yuaotian/antigravity-proxy) | +483 | 6.8k | `JavaScript` | Web Framework | 🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy… |
-| 56 | [omacom/omarchy](https://github.com/omacom/omarchy) | +476 | 48.3k | `Shell` | Other | Beautiful, Modern & Opinionated Linux |
-| 57 | [croffasia/itsaplan](https://github.com/croffasia/itsaplan) | +460 | 3.3k | `TypeScript` | Learning Resource | ⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Proj… |
-| 58 | [NihilDigit/piko](https://github.com/NihilDigit/piko) | +449 | 1.7k | `Kotlin` | Mobile | 优雅、易用、高性能的 PikPak 客户端 \| An elegant, easy-to-use, high-performance Pik… |
-| 59 | [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline) | +439 | 4.7k | `TypeScript` | Web Framework | Isometric line figures that answer the pointer. For React and for any… |
-| 60 | [greensock/GSAP](https://github.com/greensock/GSAP) | +420 | 32.1k | `JavaScript` | Web Framework | GSAP (GreenSock Animation Platform): high-performance JavaScript anim… |
-| 61 | [metadist/synaplan](https://github.com/metadist/synaplan) | +419 | 1.8k | `PHP` | LLM / Agent | Own the flow: open-source AI platform for your knowledge, models and … |
-| 62 | [hotyue/IP-Sentinel](https://github.com/hotyue/IP-Sentinel) | +417 | 2.6k | `Shell` | Other | IP-Sentinel 是一款轻量化、模块化的分布式 VPS 资产养护系统，通过地理位置信号锚定与高拟真本土流量注入，精准解决 IP 定位… |
-| 63 | [cloudflare/workerd](https://github.com/cloudflare/workerd) | +396 | 9.7k | `C++` | Other | The JavaScript / Wasm runtime that powers Cloudflare Workers |
-| 64 | [yc-software/qm](https://github.com/yc-software/qm) | +392 | 16.6k | `TypeScript` | AI / ML | Multiplayer agent harness for teams |
-| 65 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | +392 | 142.0k | `C` | CLI / DevTool | Microsoft PowerToys is a collection of utilities that supercharge pro… |
-| 66 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | +387 | 13.8k | `C++` | AI / ML | OpenVINO™ is an open source toolkit for optimizing and deploying AI i… |
-| 67 | [throneproj/Throne](https://github.com/throneproj/Throne) | +385 | 8.8k | `C++` | Other | Cross-platform GUI proxy utility (Empowered by sing-box) |
-| 68 | [N3urda/hongguoTV](https://github.com/N3urda/hongguoTV) | +384 | 2.4k | `Kotlin` | Other | 安卓 TV 红果短剧客户端 |
-| 69 | [wondelai/skills](https://github.com/wondelai/skills) | +357 | 3.2k | `Shell` | LLM / Agent | Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks … |
-| 70 | [momenbasel/PureMac](https://github.com/momenbasel/PureMac) | +342 | 8.4k | `Swift` | Mobile | Free, open-source macOS cleaner. CleanMyMac alternative with zero tel… |
-| 71 | [duckdb/duckdb](https://github.com/duckdb/duckdb) | +339 | 43.9k | `C++` | Database / Storage | DuckDB is a high-performance analytical database system |
-| 72 | [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) | +338 | 62.6k | `Shell` | Data / Analytics | A black hole for Internet advertisements |
-| 73 | [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | +302 | 56.0k | `C++` | LLM / Agent | Port of OpenAI's Whisper model in C/C++ |
-| 74 | [michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude) | +293 | 5.4k | `JavaScript` | LLM / Agent | Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, G… |
-| 75 | [FiloSottile/age](https://github.com/FiloSottile/age) | +286 | 24.9k | `Go` | CLI / DevTool | A simple, modern and secure encryption tool (and Go library) with sma… |
-| 76 | [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager) | +286 | 11.4k | `Kotlin` | Mobile | Morphe app patcher for Android |
-| 77 | [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | +284 | 9.4k | `C++` | Other | Mesh optimization library that makes meshes smaller and faster to ren… |
-| 78 | [SimonSchubert/omalauncher](https://github.com/SimonSchubert/omalauncher) | +273 | 1.2k | `Kotlin` | LLM / Agent | Agentic Android launcher: build your own apps and widgets with AI age… |
-| 79 | [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) | +270 | 12.9k | `C++` | Data / Analytics | A multi core friendly rigid body physics and collision detection libr… |
-| 80 | [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | +256 | 2.5k | `Python` | LLM / Agent | A guide on how to use the Figma MCP server |
-| 81 | [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | +255 | 41.3k | `Java` | Mobile | A libre lightweight streaming front-end for Android. |
-| 82 | [fluxerapp/fluxer](https://github.com/fluxerapp/fluxer) | +254 | 11.5k | `TypeScript` | Learning Resource | A free and open source instant messaging and VoIP chat app built for … |
-| 83 | [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app) | +254 | 742 | `Rust` | Mobile | Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux an… |
-| 84 | [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) | +248 | 18.2k | `Go` | CLI / DevTool | Go compiler for small places. Microcontrollers, WebAssembly (WASM/WAS… |
-| 85 | [jqlang/jq](https://github.com/jqlang/jq) | +240 | 36.7k | `C` | CLI / DevTool | Command-line JSON processor |
-| 86 | [traefik/traefik](https://github.com/traefik/traefik) | +232 | 66.1k | `Go` | DevOps / Infra | The Cloud Native Application Proxy |
-| 87 | [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host) | +228 | 3.9k | `TypeScript` | LLM / Agent | Codex-grade GUI for multi-agent coding — seamless cross-harness deleg… |
-| 88 | [udaysharmadev/Gravitas](https://github.com/udaysharmadev/Gravitas) | +226 | 1.2k | `Python` | LLM / Agent | Make Gemini code like Claude Models. Forces it to inspect files befor… |
-| 89 | [macro-inc/macro](https://github.com/macro-inc/macro) | +222 | 6.9k | `Rust` | LLM / Agent | Macro is a unified workspace for teams: email, chat, docs, tasks, age… |
-| 90 | [HQarroum/docker-android](https://github.com/HQarroum/docker-android) | +221 | 8.0k | `Shell` | DevOps / Infra | 🤖 A minimal and customizable Docker image running the Android emulato… |
-| 91 | [freestylefly/WeChatBridge](https://github.com/freestylefly/WeChatBridge) | +218 | 2.8k | `Kotlin` | LLM / Agent | 微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具 |
-| 92 | [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) | +209 | 5.5k | `Java` | Mobile | Morphe Patches |
-| 93 | [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) | +209 | 17.3k | `Swift` | CLI / DevTool | Run a virtual iPhone on an Apple Silicon Mac. |
-| 94 | [hypery11/flipper-tesla-fsd](https://github.com/hypery11/flipper-tesla-fsd) | +202 | 1.9k | `C++` | LLM / Agent | Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, trac… |
-| 95 | [Helldez/BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge) | +201 | 1.5k | `C++` | LLM / Agent | Run MoE models bigger than your RAM. Frontier-size MoE on a phone, la… |
-| 96 | [InterceptSuite/ProxyBridge](https://github.com/InterceptSuite/ProxyBridge) | +199 | 7.7k | `C` | Mobile | Proxy Client to force proxy to any Windows, MacOS, Linux, Android & i… |
-| 97 | [dockur/macos](https://github.com/dockur/macos) | +198 | 22.0k | `Shell` | DevOps / Infra | macOS inside a Docker container. |
-| 98 | [duixcom/Duix-Avatar](https://github.com/duixcom/Duix-Avatar) | +196 | 16.7k | `C` | CLI / DevTool | 🚀 Truly open-source AI avatar(digital human) toolkit for offline vide… |
-| 99 | [RookieEnough/Orion-Store](https://github.com/RookieEnough/Orion-Store) | +190 | 4.7k | `Kotlin` | CLI / DevTool | The ultimate home for Open Source and Cleaned apps. OrionStore offers… |
-| 100 | [trymirai/uzu](https://github.com/trymirai/uzu) | +186 | 3.6k | `Rust` | LLM / Agent | A high-performance inference engine for AI models |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | +17969 | 171.7k | `TypeScript` | CLI / DevTool | Orca lets you run a fleet of bots with your own subscription (e.g. Cl… |
+| 2 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | +8593 | 59.5k | `C++` | AI / ML | Big AI models on any consumer hardware: one-click install for Windows… |
+| 3 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | +8064 | 10.8k | `Python` | LLM / Agent | Agent skill: design any process, idea, or problem into an ICM workspa… |
+| 4 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | +7360 | 138.5k | — | Learning Resource | A collection of DESIGN.md files analysis by popular brand design syst… |
+| 5 | [thesysdev/openui](https://github.com/thesysdev/openui) | +6157 | 22.3k | `TypeScript` | LLM / Agent | The Open Standard for Generative UI |
+| 6 | [mattpocock/skills](https://github.com/mattpocock/skills) | +6009 | 344.1k | `Shell` | LLM / Agent | Skills for Real Engineers. Straight from my .agents directory. |
+| 7 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | +5239 | 320.6k | `JavaScript` | LLM / Agent | The agent harness performance optimization system. Skills, instincts,… |
+| 8 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | +4609 | 15.8k | `Rust` | AI / ML | Open source inference engine that spreads models across your GPU, RAM… |
+| 9 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | +4378 | 107.2k | `JavaScript` | LLM / Agent | Turn any idea, plan, or codebase into an interactive diagram or one-p… |
+| 10 | [obra/superpowers](https://github.com/obra/superpowers) | +4359 | 335.8k | `Shell` | AI / ML | An agentic skills framework & software development methodology that w… |
+| 11 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | +3451 | 83.1k | `Python` | CLI / DevTool | The #1 agentic social search engine. AI agent skill that researches a… |
+| 12 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | +3117 | 27.7k | `JavaScript` | LLM / Agent | A toolbox of film styles made in code for Claude Code: 99 ready to us… |
+| 13 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | +2660 | 22.8k | `Python` | Other | — |
+| 14 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | +2642 | 10.4k | `Python` | Security | Autonomous Hacking Agent for Red Team |
+| 15 | [Infisical/infisical](https://github.com/Infisical/infisical) | +2562 | 33.6k | `TypeScript` | DevOps / Infra | Infisical is the open-source platform for securing secrets, certifica… |
+| 16 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | +2308 | 5.5k | `C++` | Other | Local inference engine optimized for NVIDIA Blackwell |
+| 17 | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | +2246 | 65.9k | `Python` | CLI / DevTool | A skill to stop your coding agent from burying the answer. ADHD-frien… |
+| 18 | [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | +2241 | 13.3k | `C++` | LLM / Agent | A lightweight, cross-platform remote desktop software with support fo… |
+| 19 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | +2189 | 83.1k | `Python` | LLM / Agent | Local UI to run and train LLMs and diffusion models. Supports GGUF, M… |
+| 20 | [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) | +2031 | 5.8k | `Kotlin` | Other | A modern, cool, sleek music player. made with <3 |
+| 21 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | +1864 | 57.8k | `Shell` | LLM / Agent | Teach your agent to use Obsidian and open formats including Markdown,… |
+| 22 | [cursor/plugins](https://github.com/cursor/plugins) | +1758 | 23.0k | `TypeScript` | Other | Cursor plugin specification and official plugins |
+| 23 | [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) | +1723 | 10.2k | `Python` | LLM / Agent | Sellbird (formerly Harvey): the open-source outreach platform that ru… |
+| 24 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | +1608 | 134.4k | `Rust` | Mobile | An open-source remote desktop application designed for self-hosting, … |
+| 25 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | +1596 | 138.6k | `C++` | LLM / Agent | LLM inference in C/C++ |
+| 26 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | +1584 | 198.8k | `Go` | Learning Resource | A curated list of awesome Go frameworks, libraries and software |
+| 27 | [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) | +1547 | 4.2k | `Rust` | CLI / DevTool | Fast, native YouTube Music desktop app for Windows, macOS and Linux, … |
+| 28 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | +1541 | 92.3k | `C++` | Security | Bitcoin Core integration/staging tree |
+| 29 | [trycua/cua](https://github.com/trycua/cua) | +1495 | 35.4k | `Rust` | LLM / Agent | Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, … |
+| 30 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | +1488 | 33.1k | `JavaScript` | LLM / Agent | Make Any Website your CLI & automate your logged-in Chrome for AI age… |
+| 31 | [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid) | +1459 | 2.4k | `Kotlin` | Mobile | Turn an old Android phone into a home server: SSH, web hosting, Jelly… |
+| 32 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | +1448 | 65.6k | `JavaScript` | LLM / Agent | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO… |
+| 33 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | +1268 | 84.0k | `TypeScript` | LLM / Agent | 🌊 The original agent harness. Deploy intelligent multi-player swarms,… |
+| 34 | [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | +1204 | 6.9k | `TypeScript` | LLM / Agent | The all-in-one local AI studio for your desktop: chat, image and vide… |
+| 35 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | +1119 | 21.2k | `Python` | LLM / Agent | Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开… |
+| 36 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | +1118 | 4.2k | `TypeScript` | Web Framework | Self-hostable CRM template for WhatsApp — shared inbox, contacts, sal… |
+| 37 | [jundot/omlx](https://github.com/jundot/omlx) | +1097 | 25.3k | `Python` | LLM / Agent | LLM inference server with continuous batching & SSD caching for Apple… |
+| 38 | [Ryze-AI-Adgent/open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) | +1087 | 11.8k | `Shell` | LLM / Agent | Claude skills for SEO audits, keyword research, rank tracking, and AI… |
+| 39 | [ollama/ollama](https://github.com/ollama/ollama) | +1040 | 189.8k | `Go` | LLM / Agent | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-os… |
+| 40 | [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) | +1004 | 29.6k | `Go` | Mobile | A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u… |
+| 41 | [iptv-org/iptv](https://github.com/iptv-org/iptv) | +995 | 146.4k | `TypeScript` | Learning Resource | Collection of publicly available IPTV channels from all over the world |
+| 42 | [laravel/rust](https://github.com/laravel/rust) | +987 | 3.1k | `TypeScript` | Web Framework | Laravel Rust is a full-stack web framework for ambitious applications. |
+| 43 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | +904 | 147.5k | `Python` | LLM / Agent | 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. |
+| 44 | [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) | +731 | 3.6k | `Kotlin` | Mobile | Made for listening, not logging in. Levyra is an open-source music pl… |
+| 45 | [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next) | +730 | 3.5k | `Kotlin` | Data / Analytics | A feature-rich Shizuku fork with improved setup, reliability, UI, and… |
+| 46 | [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | +654 | 4.4k | `Go` | LLM / Agent | The cross-harness, self-improving memory layer for AI agents. Join ou… |
+| 47 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | +652 | 35.7k | `JavaScript` | LLM / Agent | Free, local plugin that keeps tool output out of your coding agent's … |
+| 48 | [coollabsio/coolify](https://github.com/coollabsio/coolify) | +639 | 68.1k | `PHP` | Database / Storage | An open-source, self-hostable PaaS alternative to Vercel, Heroku & Ne… |
+| 49 | [incoai/splash](https://github.com/incoai/splash) | +607 | 3.8k | `C++` | LLM / Agent | A local inference engine for Apple silicon, built around the model. |
+| 50 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | +570 | 92.0k | `TypeScript` | LLM / Agent | Open-source real-time global intelligence dashboard, REST API, and MC… |
+| 51 | [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) | +565 | 35.4k | `Rust` | CLI / DevTool | Professional Antigravity Account Manager & Switcher. One-click seamle… |
+| 52 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | +560 | 120.6k | `Swift` | Learning Resource |  This project is dedicated to collecting high-quality macOS software… |
+| 53 | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | +556 | 43.8k | `Python` | Web Framework | A community-maintained Python framework for creating mathematical ani… |
+| 54 | [NihilDigit/piko](https://github.com/NihilDigit/piko) | +540 | 1.8k | `Kotlin` | Mobile | 优雅、易用、高性能的 PikPak 客户端 \| An elegant, easy-to-use, high-performance Pik… |
+| 55 | [syncthing/syncthing](https://github.com/syncthing/syncthing) | +464 | 91.6k | `Go` | Other | Open Source Continuous File Synchronization |
+| 56 | [croffasia/itsaplan](https://github.com/croffasia/itsaplan) | +463 | 3.3k | `TypeScript` | Learning Resource | ⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Proj… |
+| 57 | [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) | +459 | 19.7k | `TypeScript` | LLM / Agent | Visualize any GitHub codebase: free interactive architecture diagrams… |
+| 58 | [omacom/omarchy](https://github.com/omacom/omarchy) | +456 | 48.4k | `Shell` | Other | Beautiful, Modern & Opinionated Linux |
+| 59 | [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | +452 | 2.8k | `TypeScript` | LLM / Agent | MiniMax Code: Delivering Intelligence Under Cost and Attention Constr… |
+| 60 | [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline) | +450 | 4.7k | `TypeScript` | Web Framework | Isometric line figures that answer the pointer. For React and for any… |
+| 61 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | +439 | 36.4k | `C++` | AI / ML | Official source code of FreeCAD, a free and opensource multiplatform … |
+| 62 | [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | +411 | 79.3k | `Java` | Learning Resource | Free and Open Source, Distributed, RESTful Search Engine |
+| 63 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | +403 | 142.0k | `C` | CLI / DevTool | Microsoft PowerToys is a collection of utilities that supercharge pro… |
+| 64 | [wondelai/skills](https://github.com/wondelai/skills) | +402 | 3.3k | `Shell` | LLM / Agent | Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks … |
+| 65 | [justshivv/Opentune](https://github.com/justshivv/Opentune) | +400 | 1.0k | `Kotlin` | Mobile | A free, open-source Android music app with no ads, synced lyrics, bac… |
+| 66 | [cloudflare/workerd](https://github.com/cloudflare/workerd) | +396 | 9.7k | `C++` | Other | The JavaScript / Wasm runtime that powers Cloudflare Workers |
+| 67 | [metadist/synaplan](https://github.com/metadist/synaplan) | +377 | 1.8k | `PHP` | LLM / Agent | Own the flow: open-source AI platform for your knowledge, models and … |
+| 68 | [laravel/rust-framework](https://github.com/laravel/rust-framework) | +366 | 1.2k | `Rust` | Web Framework | Laravel is a web application framework for building ambitious applica… |
+| 69 | [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | +366 | 9.4k | `C++` | Other | Mesh optimization library that makes meshes smaller and faster to ren… |
+| 70 | [SimonSchubert/omalauncher](https://github.com/SimonSchubert/omalauncher) | +363 | 1.3k | `Kotlin` | LLM / Agent | Agentic Android launcher: build your own apps and widgets with AI age… |
+| 71 | [momenbasel/PureMac](https://github.com/momenbasel/PureMac) | +358 | 8.4k | `Swift` | Mobile | Free, open-source macOS cleaner. CleanMyMac alternative with zero tel… |
+| 72 | [throneproj/Throne](https://github.com/throneproj/Throne) | +355 | 8.8k | `C++` | Other | Cross-platform GUI proxy utility (Empowered by sing-box) |
+| 73 | [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) | +351 | 62.7k | `Shell` | Data / Analytics | A black hole for Internet advertisements |
+| 74 | [prettier/prettier](https://github.com/prettier/prettier) | +344 | 52.8k | `JavaScript` | Web Framework | Prettier is an opinionated code formatter. |
+| 75 | [grafana/loki](https://github.com/grafana/loki) | +334 | 29.6k | `Go` | Other | Like Prometheus, but for logs. |
+| 76 | [goharbor/harbor](https://github.com/goharbor/harbor) | +331 | 30.1k | `Go` | DevOps / Infra | Harbor is a CNCF graduated open-source container registry to manage c… |
+| 77 | [xiaojieonly/Ehviewer_CN_SXJ](https://github.com/xiaojieonly/Ehviewer_CN_SXJ) | +325 | 30.2k | `C` | Mobile | ehviewer，用爱发电，快乐前行 |
+| 78 | [duckdb/duckdb](https://github.com/duckdb/duckdb) | +315 | 43.9k | `C++` | Database / Storage | DuckDB is a high-performance analytical database system |
+| 79 | [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app) | +291 | 888 | `Rust` | Mobile | Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux an… |
+| 80 | [helm/helm](https://github.com/helm/helm) | +289 | 30.8k | `Go` | DevOps / Infra | The Kubernetes Package Manager |
+| 81 | [hotyue/IP-Sentinel](https://github.com/hotyue/IP-Sentinel) | +286 | 2.6k | `Shell` | Other | IP-Sentinel 是一款轻量化、模块化的分布式 VPS 资产养护系统，通过地理位置信号锚定与高拟真本土流量注入，精准解决 IP 定位… |
+| 82 | [FiloSottile/age](https://github.com/FiloSottile/age) | +283 | 24.9k | `Go` | CLI / DevTool | A simple, modern and secure encryption tool (and Go library) with sma… |
+| 83 | [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | +268 | 2.6k | `Python` | LLM / Agent | A guide on how to use the Figma MCP server |
+| 84 | [honojs/hono](https://github.com/honojs/hono) | +262 | 33.5k | `TypeScript` | Web Framework | Web framework built on Web Standards |
+| 85 | [astral-sh/ty](https://github.com/astral-sh/ty) | +256 | 20.6k | `Python` | Other | An extremely fast Python type checker and language server, written in… |
+| 86 | [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host) | +250 | 4.0k | `TypeScript` | LLM / Agent | Codex-grade GUI for multi-agent coding — seamless cross-harness deleg… |
+| 87 | [rancher/rancher](https://github.com/rancher/rancher) | +246 | 26.4k | `Go` | DevOps / Infra | Complete container management platform |
+| 88 | [noctalia-dev/umbriel](https://github.com/noctalia-dev/umbriel) | +243 | 2.2k | `C++` | Web Framework | A Wayland compositor designed for daily use, with scrolling, dwindle,… |
+| 89 | [dockur/macos](https://github.com/dockur/macos) | +242 | 22.0k | `Shell` | DevOps / Infra | macOS inside a Docker container. |
+| 90 | [pppscn/SmsForwarder](https://github.com/pppscn/SmsForwarder) | +231 | 29.4k | `Kotlin` | Mobile | 短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群… |
+| 91 | [traefik/traefik](https://github.com/traefik/traefik) | +230 | 66.1k | `Go` | DevOps / Infra | The Cloud Native Application Proxy |
+| 92 | [fluxcd/flux2](https://github.com/fluxcd/flux2) | +228 | 8.8k | `Go` | DevOps / Infra | Open and extensible continuous delivery solution for Kubernetes. Powe… |
+| 93 | [macro-inc/macro](https://github.com/macro-inc/macro) | +220 | 6.9k | `Rust` | LLM / Agent | Macro is a unified workspace for teams: email, chat, docs, tasks, age… |
+| 94 | [EchoMusicApp/Echo-Music](https://github.com/EchoMusicApp/Echo-Music) | +218 | 3.2k | `Kotlin` | CLI / DevTool | A free, open-source YouTube Music client for Android. |
+| 95 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | +217 | 5.2k | `Python` | LLM / Agent | Skills for the Gemini API, SDK and model/agent interactions |
+| 96 | [freestylefly/WeChatBridge](https://github.com/freestylefly/WeChatBridge) | +214 | 2.8k | `Kotlin` | LLM / Agent | 微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具 |
+| 97 | [bol-van/zapret2](https://github.com/bol-van/zapret2) | +207 | 6.7k | `C` | Learning Resource | anti-dpi software |
+| 98 | [opf/openproject](https://github.com/opf/openproject) | +206 | 18.1k | `Ruby` | Learning Resource | OpenProject is the leading open source project management software fo… |
+| 99 | [duixcom/Duix-Avatar](https://github.com/duixcom/Duix-Avatar) | +203 | 16.7k | `C` | CLI / DevTool | 🚀 Truly open-source AI avatar(digital human) toolkit for offline vide… |
+| 100 | [guoyue2010/lxmusic-](https://github.com/guoyue2010/lxmusic-) | +201 | 7.5k | `JavaScript` | Other | lxmusic(洛雪音乐)全网最新最全音源 |
 
 ## By Language
 
@@ -128,277 +128,286 @@ Sourced from `github.com/trending?since=weekly` (overall + 14 language pages). U
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | +7394 | 10.3k | `Python` | Agent skill: design any process, idea, or problem into an ICM workspa… |
-| 2 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | +5551 | 36.9k | `Python` | A Claude Code skill bundle for bug hunting and external red-team work… |
-| 3 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | +3692 | 82.6k | `Python` | The #1 agentic social search engine. AI agent skill that researches a… |
-| 4 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | +3360 | 23.5k | `Python` | AutoClip｜The open-source OpusClip alternative — local-first AI clippi… |
-| 5 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | +2843 | 78.3k | `Python` | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 … |
-| 6 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | +2300 | 22.4k | `Python` | — |
-| 7 | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | +2245 | 65.7k | `Python` | A skill to stop your coding agent from burying the answer. ADHD-frien… |
-| 8 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | +2043 | 9.4k | `Python` | Autonomous Hacking Agent for Red Team |
-| 9 | [p-e-w/heretic](https://github.com/p-e-w/heretic) | +1942 | 46.5k | `Python` | Training-free language model modification: Remove censorship, suppres… |
-| 10 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | +1907 | 82.7k | `Python` | Local UI to run and train LLMs and diffusion models. Supports GGUF, M… |
-| 11 | [jundot/omlx](https://github.com/jundot/omlx) | +1007 | 25.2k | `Python` | LLM inference server with continuous batching & SSD caching for Apple… |
-| 12 | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | +554 | 43.8k | `Python` | A community-maintained Python framework for creating mathematical ani… |
-| 13 | [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | +256 | 2.5k | `Python` | A guide on how to use the Figma MCP server |
-| 14 | [udaysharmadev/Gravitas](https://github.com/udaysharmadev/Gravitas) | +226 | 1.2k | `Python` | Make Gemini code like Claude Models. Forces it to inspect files befor… |
-| 15 | [PrismML-Eng/Bonsai-demo](https://github.com/PrismML-Eng/Bonsai-demo) | +109 | 3.8k | `Python` | Bonsai Demo |
+| 1 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | +8064 | 10.8k | `Python` | Agent skill: design any process, idea, or problem into an ICM workspa… |
+| 2 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | +3451 | 83.1k | `Python` | The #1 agentic social search engine. AI agent skill that researches a… |
+| 3 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | +2660 | 22.8k | `Python` | — |
+| 4 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | +2642 | 10.4k | `Python` | Autonomous Hacking Agent for Red Team |
+| 5 | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | +2246 | 65.9k | `Python` | A skill to stop your coding agent from burying the answer. ADHD-frien… |
+| 6 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | +2189 | 83.1k | `Python` | Local UI to run and train LLMs and diffusion models. Supports GGUF, M… |
+| 7 | [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) | +1723 | 10.2k | `Python` | Sellbird (formerly Harvey): the open-source outreach platform that ru… |
+| 8 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | +1119 | 21.2k | `Python` | Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开… |
+| 9 | [jundot/omlx](https://github.com/jundot/omlx) | +1097 | 25.3k | `Python` | LLM inference server with continuous batching & SSD caching for Apple… |
+| 10 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | +904 | 147.5k | `Python` | 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. |
+| 11 | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | +556 | 43.8k | `Python` | A community-maintained Python framework for creating mathematical ani… |
+| 12 | [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide) | +268 | 2.6k | `Python` | A guide on how to use the Figma MCP server |
+| 13 | [astral-sh/ty](https://github.com/astral-sh/ty) | +256 | 20.6k | `Python` | An extremely fast Python type checker and language server, written in… |
+| 14 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | +217 | 5.2k | `Python` | Skills for the Gemini API, SDK and model/agent interactions |
+| 15 | [amazon-science/chronos-forecasting](https://github.com/amazon-science/chronos-forecasting) | +115 | 6.5k | `Python` | Chronos: Pretrained Models for Time Series Forecasting |
+| 16 | [turboderp-org/exllamav3](https://github.com/turboderp-org/exllamav3) | +61 | 2.0k | `Python` | An optimized quantization and inference library for running LLMs loca… |
 
 ### JavaScript
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | +5277 | 319.8k | `JavaScript` | The agent harness performance optimization system. Skills, instincts,… |
-| 2 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | +4283 | 106.5k | `JavaScript` | Turn any idea, plan, or codebase into an interactive diagram or one-p… |
-| 3 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | +1484 | 65.3k | `JavaScript` | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO… |
-| 4 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | +1143 | 33.0k | `JavaScript` | Make Any Website your CLI & automate your logged-in Chrome for AI age… |
-| 5 | [yuaotian/antigravity-proxy](https://github.com/yuaotian/antigravity-proxy) | +483 | 6.8k | `JavaScript` | 🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy… |
-| 6 | [greensock/GSAP](https://github.com/greensock/GSAP) | +420 | 32.1k | `JavaScript` | GSAP (GreenSock Animation Platform): high-performance JavaScript anim… |
-| 7 | [michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude) | +293 | 5.4k | `JavaScript` | Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, G… |
-| 8 | [eslint/eslint](https://github.com/eslint/eslint) | +71 | 27.7k | `JavaScript` | Find and fix problems in your JavaScript code. |
+| 1 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | +5239 | 320.6k | `JavaScript` | The agent harness performance optimization system. Skills, instincts,… |
+| 2 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | +4378 | 107.2k | `JavaScript` | Turn any idea, plan, or codebase into an interactive diagram or one-p… |
+| 3 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | +3117 | 27.7k | `JavaScript` | A toolbox of film styles made in code for Claude Code: 99 ready to us… |
+| 4 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | +1488 | 33.1k | `JavaScript` | Make Any Website your CLI & automate your logged-in Chrome for AI age… |
+| 5 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | +1448 | 65.6k | `JavaScript` | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO… |
+| 6 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | +652 | 35.7k | `JavaScript` | Free, local plugin that keeps tool output out of your coding agent's … |
+| 7 | [prettier/prettier](https://github.com/prettier/prettier) | +344 | 52.8k | `JavaScript` | Prettier is an opinionated code formatter. |
+| 8 | [guoyue2010/lxmusic-](https://github.com/guoyue2010/lxmusic-) | +201 | 7.5k | `JavaScript` | lxmusic(洛雪音乐)全网最新最全音源 |
+| 9 | [is-a-dev/register](https://github.com/is-a-dev/register) | +74 | 12.0k | `JavaScript` | Grab your own sweet-looking '.is-a.dev' subdomain. |
+| 10 | [chartjs/Chart.js](https://github.com/chartjs/Chart.js) | +38 | 67.9k | `JavaScript` | Simple HTML5 Charts using the <canvas> tag |
 
 ### TypeScript
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | +17137 | 168.1k | `TypeScript` | Orca lets you run a fleet of bots with your own subscription (e.g. Cl… |
-| 2 | [thesysdev/openui](https://github.com/thesysdev/openui) | +5688 | 21.9k | `TypeScript` | The Open Standard for Generative UI |
-| 3 | [Infisical/infisical](https://github.com/Infisical/infisical) | +2408 | 33.4k | `TypeScript` | Infisical is the open-source platform for securing secrets, certifica… |
-| 4 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | +2222 | 17.5k | `TypeScript` | A library of Agent Skills designed to work with the Stitch MCP server… |
-| 5 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | +2125 | 62.5k | `TypeScript` | Chrome DevTools for coding agents |
-| 6 | [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame) | +1874 | 5.9k | `TypeScript` | The open-source studio for making games with AI. Your own one-person … |
-| 7 | [cursor/plugins](https://github.com/cursor/plugins) | +1782 | 22.7k | `TypeScript` | Cursor plugin specification and official plugins |
-| 8 | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | +1525 | 82.7k | `TypeScript` | There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) i… |
-| 9 | [iptv-org/iptv](https://github.com/iptv-org/iptv) | +1200 | 146.3k | `TypeScript` | Collection of publicly available IPTV channels from all over the world |
-| 10 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | +1051 | 4.0k | `TypeScript` | Self-hostable CRM template for WhatsApp — shared inbox, contacts, sal… |
-| 11 | [croffasia/itsaplan](https://github.com/croffasia/itsaplan) | +460 | 3.3k | `TypeScript` | ⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Proj… |
-| 12 | [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline) | +439 | 4.7k | `TypeScript` | Isometric line figures that answer the pointer. For React and for any… |
-| 13 | [yc-software/qm](https://github.com/yc-software/qm) | +392 | 16.6k | `TypeScript` | Multiplayer agent harness for teams |
-| 14 | [fluxerapp/fluxer](https://github.com/fluxerapp/fluxer) | +254 | 11.5k | `TypeScript` | A free and open source instant messaging and VoIP chat app built for … |
-| 15 | [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host) | +228 | 3.9k | `TypeScript` | Codex-grade GUI for multi-agent coding — seamless cross-harness deleg… |
-| 16 | [WhiskeySockets/Baileys](https://github.com/WhiskeySockets/Baileys) | +112 | 11.9k | `TypeScript` | Socket-based TS/JavaScript API for WhatsApp Web |
-| 17 | [m14r41/PentestingEverything](https://github.com/m14r41/PentestingEverything) | +103 | 2.5k | `TypeScript` | Complete Solution for VAPT/AppSec and Pentesting Guide: Web \| Mobile … |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | +17969 | 171.7k | `TypeScript` | Orca lets you run a fleet of bots with your own subscription (e.g. Cl… |
+| 2 | [thesysdev/openui](https://github.com/thesysdev/openui) | +6157 | 22.3k | `TypeScript` | The Open Standard for Generative UI |
+| 3 | [Infisical/infisical](https://github.com/Infisical/infisical) | +2562 | 33.6k | `TypeScript` | Infisical is the open-source platform for securing secrets, certifica… |
+| 4 | [cursor/plugins](https://github.com/cursor/plugins) | +1758 | 23.0k | `TypeScript` | Cursor plugin specification and official plugins |
+| 5 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | +1268 | 84.0k | `TypeScript` | 🌊 The original agent harness. Deploy intelligent multi-player swarms,… |
+| 6 | [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | +1204 | 6.9k | `TypeScript` | The all-in-one local AI studio for your desktop: chat, image and vide… |
+| 7 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | +1118 | 4.2k | `TypeScript` | Self-hostable CRM template for WhatsApp — shared inbox, contacts, sal… |
+| 8 | [iptv-org/iptv](https://github.com/iptv-org/iptv) | +995 | 146.4k | `TypeScript` | Collection of publicly available IPTV channels from all over the world |
+| 9 | [laravel/rust](https://github.com/laravel/rust) | +987 | 3.1k | `TypeScript` | Laravel Rust is a full-stack web framework for ambitious applications. |
+| 10 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | +570 | 92.0k | `TypeScript` | Open-source real-time global intelligence dashboard, REST API, and MC… |
+| 11 | [croffasia/itsaplan](https://github.com/croffasia/itsaplan) | +463 | 3.3k | `TypeScript` | ⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Proj… |
+| 12 | [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) | +459 | 19.7k | `TypeScript` | Visualize any GitHub codebase: free interactive architecture diagrams… |
+| 13 | [MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code) | +452 | 2.8k | `TypeScript` | MiniMax Code: Delivering Intelligence Under Cost and Attention Constr… |
+| 14 | [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline) | +450 | 4.7k | `TypeScript` | Isometric line figures that answer the pointer. For React and for any… |
+| 15 | [honojs/hono](https://github.com/honojs/hono) | +262 | 33.5k | `TypeScript` | Web framework built on Web Standards |
+| 16 | [BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host) | +250 | 4.0k | `TypeScript` | Codex-grade GUI for multi-agent coding — seamless cross-harness deleg… |
 
 ### Go
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | +6593 | 35.2k | `Go` | ARTEX: AI autonomous penetration testing system. Self-hosted, model-a… |
-| 2 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | +1536 | 198.6k | `Go` | A curated list of awesome Go frameworks, libraries and software |
-| 3 | [tailscale/tailcat](https://github.com/tailscale/tailcat) | +1174 | 12.4k | `Go` | like netcat, but over Tailscale's data plane, without Tailscale's con… |
-| 4 | [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) | +934 | 29.4k | `Go` | A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u… |
-| 5 | [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | +604 | 4.3k | `Go` | The cross-harness, self-improving memory layer for AI agents. Join ou… |
-| 6 | [FiloSottile/age](https://github.com/FiloSottile/age) | +286 | 24.9k | `Go` | A simple, modern and secure encryption tool (and Go library) with sma… |
-| 7 | [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) | +248 | 18.2k | `Go` | Go compiler for small places. Microcontrollers, WebAssembly (WASM/WAS… |
-| 8 | [traefik/traefik](https://github.com/traefik/traefik) | +232 | 66.1k | `Go` | The Cloud Native Application Proxy |
-| 9 | [charmbracelet/glow](https://github.com/charmbracelet/glow) | +172 | 28.4k | `Go` | Render markdown on the CLI, with pizzazz! 💅🏻 |
-| 10 | [zzet/gortex](https://github.com/zzet/gortex) | +169 | 2.9k | `Go` | High-performance code-intelligence engine for AI agents and IDE, supp… |
-| 11 | [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | +152 | 17.2k | `Go` | MCP Toolbox for Databases is an open source MCP server for databases. |
-| 12 | [k3s-io/k3s](https://github.com/k3s-io/k3s) | +144 | 34.7k | `Go` | Lightweight Kubernetes |
-| 13 | [netdata/netdata](https://github.com/netdata/netdata) | +137 | 81.8k | `Go` | Full-stack observability · Metrics · Logs · Traces · Flows · Topology… |
-| 14 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | +117 | 112.0k | `Go` | TypeScript is a superset of JavaScript that compiles to clean JavaScr… |
-| 15 | [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) | +106 | 3.5k | `Go` | Open-source autonomous AI pentester (the open-source XBOW alternative… |
-| 16 | [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) | +31 | 32.7k | `Go` | CockroachDB — the cloud native, distributed SQL database designed for… |
-| 17 | [istio/istio](https://github.com/istio/istio) | +28 | 38.6k | `Go` | Connect, secure, control, and observe services. |
+| 1 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | +1584 | 198.8k | `Go` | A curated list of awesome Go frameworks, libraries and software |
+| 2 | [ollama/ollama](https://github.com/ollama/ollama) | +1040 | 189.8k | `Go` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-os… |
+| 3 | [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) | +1004 | 29.6k | `Go` | A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u… |
+| 4 | [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | +654 | 4.4k | `Go` | The cross-harness, self-improving memory layer for AI agents. Join ou… |
+| 5 | [syncthing/syncthing](https://github.com/syncthing/syncthing) | +464 | 91.6k | `Go` | Open Source Continuous File Synchronization |
+| 6 | [grafana/loki](https://github.com/grafana/loki) | +334 | 29.6k | `Go` | Like Prometheus, but for logs. |
+| 7 | [goharbor/harbor](https://github.com/goharbor/harbor) | +331 | 30.1k | `Go` | Harbor is a CNCF graduated open-source container registry to manage c… |
+| 8 | [helm/helm](https://github.com/helm/helm) | +289 | 30.8k | `Go` | The Kubernetes Package Manager |
+| 9 | [FiloSottile/age](https://github.com/FiloSottile/age) | +283 | 24.9k | `Go` | A simple, modern and secure encryption tool (and Go library) with sma… |
+| 10 | [rancher/rancher](https://github.com/rancher/rancher) | +246 | 26.4k | `Go` | Complete container management platform |
+| 11 | [traefik/traefik](https://github.com/traefik/traefik) | +230 | 66.1k | `Go` | The Cloud Native Application Proxy |
+| 12 | [fluxcd/flux2](https://github.com/fluxcd/flux2) | +228 | 8.8k | `Go` | Open and extensible continuous delivery solution for Kubernetes. Powe… |
+| 13 | [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | +160 | 17.2k | `Go` | MCP Toolbox for Databases is an open source MCP server for databases. |
+| 14 | [k3s-io/k3s](https://github.com/k3s-io/k3s) | +141 | 34.7k | `Go` | Lightweight Kubernetes |
+| 15 | [derailed/k9s](https://github.com/derailed/k9s) | +137 | 35.3k | `Go` | 🐶 Kubernetes CLI To Manage Your Clusters In Style! |
+| 16 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | +122 | 112.0k | `Go` | TypeScript is a superset of JavaScript that compiles to clean JavaScr… |
+| 17 | [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) | +114 | 3.5k | `Go` | Open-source autonomous AI pentester (the open-source XBOW alternative… |
+| 18 | [d2lang/d2](https://github.com/d2lang/d2) | +91 | 26.1k | `Go` | D2 is a modern diagram scripting language that turns text to diagrams. |
+| 19 | [meshery/meshery](https://github.com/meshery/meshery) | +75 | 12.5k | `Go` | Meshery, the cloud native manager |
+| 20 | [mostlygeek/llama-swap](https://github.com/mostlygeek/llama-swap) | +71 | 6.4k | `Go` | Reliable model swapping for any local AI server. Chosen by thousands … |
+| 21 | [istio/istio](https://github.com/istio/istio) | +33 | 38.6k | `Go` | Connect, secure, control, and observe services. |
 
 ### Rust
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) | +3384 | 6.5k | `Rust` | programmatic video rendering framework that is actually fast |
-| 2 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | +3172 | 13.9k | `Rust` | Open source inference engine that spreads models across your GPU, RAM… |
-| 3 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | +1672 | 134.2k | `Rust` | An open-source remote desktop application designed for self-hosting, … |
-| 4 | [trycua/cua](https://github.com/trycua/cua) | +1522 | 35.2k | `Rust` | Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, … |
-| 5 | [aimod-cc/Agent2API](https://github.com/aimod-cc/Agent2API) | +496 | 3.5k | `Rust` | Local AI routing gateway with Agent client takeover — reuse existing … |
-| 6 | [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app) | +254 | 742 | `Rust` | Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux an… |
-| 7 | [macro-inc/macro](https://github.com/macro-inc/macro) | +222 | 6.9k | `Rust` | Macro is a unified workspace for teams: email, chat, docs, tasks, age… |
-| 8 | [trymirai/uzu](https://github.com/trymirai/uzu) | +186 | 3.6k | `Rust` | A high-performance inference engine for AI models |
-| 9 | [LootJunkieAzza/NVForever](https://github.com/LootJunkieAzza/NVForever) | +150 | 404 | `Rust` | NVForever Rebuilt New Vegas Game Engine in Rust |
+| 1 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | +4609 | 15.8k | `Rust` | Open source inference engine that spreads models across your GPU, RAM… |
+| 2 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | +1608 | 134.4k | `Rust` | An open-source remote desktop application designed for self-hosting, … |
+| 3 | [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) | +1547 | 4.2k | `Rust` | Fast, native YouTube Music desktop app for Windows, macOS and Linux, … |
+| 4 | [trycua/cua](https://github.com/trycua/cua) | +1495 | 35.4k | `Rust` | Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, … |
+| 5 | [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) | +565 | 35.4k | `Rust` | Professional Antigravity Account Manager & Switcher. One-click seamle… |
+| 6 | [laravel/rust-framework](https://github.com/laravel/rust-framework) | +366 | 1.2k | `Rust` | Laravel is a web application framework for building ambitious applica… |
+| 7 | [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app) | +291 | 888 | `Rust` | Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux an… |
+| 8 | [macro-inc/macro](https://github.com/macro-inc/macro) | +220 | 6.9k | `Rust` | Macro is a unified workspace for teams: email, chat, docs, tasks, age… |
+| 9 | [LootJunkieAzza/NVForever](https://github.com/LootJunkieAzza/NVForever) | +135 | 411 | `Rust` | NVForever Rebuilt New Vegas Game Engine in Rust |
+| 10 | [google/comprehensive-rust](https://github.com/google/comprehensive-rust) | +93 | 33.7k | `Rust` | This is the Rust course used by the Android team at Google. It provid… |
 
 ### Java
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | +255 | 41.3k | `Java` | A libre lightweight streaming front-end for Android. |
-| 2 | [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) | +209 | 5.5k | `Java` | Morphe Patches |
-| 3 | [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android) | +123 | 30.6k | `Java` | Telegram for Android source |
-| 4 | [apache/kafka](https://github.com/apache/kafka) | +87 | 34.5k | `Java` | Apache Kafka - A distributed event streaming platform |
-| 5 | [kestra-io/kestra](https://github.com/kestra-io/kestra) | +87 | 30.5k | `Java` | Orchestrate everything, everywhere. The open-source control plane for… |
-| 6 | [microg/GmsCore](https://github.com/microg/GmsCore) | +86 | 15.7k | `Java` | Free implementation of Play Services |
-| 7 | [exteraSquad/exteraGram](https://github.com/exteraSquad/exteraGram) | +84 | 2.0k | `Java` | Telegram client based on Android sources with new features |
-| 8 | [crimera/piko](https://github.com/crimera/piko) | +83 | 6.3k | `Java` | morphe patches for twitter and instagram |
-| 9 | [jeecgboot/JeecgBoot](https://github.com/jeecgboot/JeecgBoot) | +83 | 48.8k | `Java` | 一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱… |
-| 10 | [NotHarshhaa/DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) | +73 | 5.7k | `Java` | 🚀 Real-world DevOps projects for aspiring engineers — Beginner to Adv… |
-| 11 | [traccar/traccar](https://github.com/traccar/traccar) | +71 | 8.3k | `Java` | Open source GPS tracking platform - self-hosted or managed, 200+ devi… |
-| 12 | [termux/termux-api](https://github.com/termux/termux-api) | +51 | 4.8k | `Java` | Termux add-on app which exposes device functionality as API to comman… |
-| 13 | [libgdx/libgdx](https://github.com/libgdx/libgdx) | +45 | 25.6k | `Java` | Desktop/Android/HTML5/iOS Java game development framework |
-| 14 | [alibaba/spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) | +33 | 11.2k | `Java` | Agentic AI Framework for Java Developers |
-| 15 | [apache/cassandra](https://github.com/apache/cassandra) | +19 | 10.2k | `Java` | Open source transactional distributed database. Linear scalability an… |
-| 16 | [apache/commons-lang](https://github.com/apache/commons-lang) | +2 | 3.0k | `Java` | Apache Commons Lang |
-| 17 | [DataDog/dd-trace-java](https://github.com/DataDog/dd-trace-java) | — | 739 | `Java` | Datadog APM client for Java |
-| 18 | [apache/camel-quarkus](https://github.com/apache/camel-quarkus) | — | 306 | `Java` | Apache Camel Quarkus |
+| 1 | [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | +411 | 79.3k | `Java` | Free and Open Source, Distributed, RESTful Search Engine |
+| 2 | [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) | +200 | 5.5k | `Java` | Morphe Patches |
+| 3 | [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android) | +125 | 30.6k | `Java` | Telegram for Android source |
+| 4 | [researchxxl/syncthing-android](https://github.com/researchxxl/syncthing-android) | +91 | 3.6k | `Java` | Syncthing-Fork - A Syncthing Wrapper for Android. |
+| 5 | [apache/kafka](https://github.com/apache/kafka) | +88 | 34.5k | `Java` | Apache Kafka - A distributed event streaming platform |
+| 6 | [beemdevelopment/Aegis](https://github.com/beemdevelopment/Aegis) | +84 | 13.8k | `Java` | A free, secure and open source app for Android to manage your 2-step … |
+| 7 | [NotHarshhaa/DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) | +80 | 5.7k | `Java` | 🚀 Real-world DevOps projects for aspiring engineers — Beginner to Adv… |
+| 8 | [kestra-io/kestra](https://github.com/kestra-io/kestra) | +77 | 30.5k | `Java` | Orchestrate everything, everywhere. The open-source control plane for… |
+| 9 | [conductor-oss/conductor](https://github.com/conductor-oss/conductor) | +65 | 32.6k | `Java` | Durable workflow and agent orchestration. Open-source durable executi… |
+| 10 | [SysAdminDoc/HushGram](https://github.com/SysAdminDoc/HushGram) | +62 | 600 | `Java` | HushGram v0.0.24: Morphe patches for Instagram that hide ads, suggest… |
+| 11 | [ghorbelhamdi/buddy-android](https://github.com/ghorbelhamdi/buddy-android) | +60 | 432 | `Java` | Android AI assistant in a floating bubble: Claude Code, Codex, OpenCo… |
+| 12 | [termux/termux-api](https://github.com/termux/termux-api) | +54 | 4.8k | `Java` | Termux add-on app which exposes device functionality as API to comman… |
+| 13 | [libgdx/libgdx](https://github.com/libgdx/libgdx) | +38 | 25.6k | `Java` | Desktop/Android/HTML5/iOS Java game development framework |
+| 14 | [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) | +25 | 34.6k | `Java` | A browser automation framework and ecosystem. |
+| 15 | [quarkusio/quarkus](https://github.com/quarkusio/quarkus) | +23 | 16.0k | `Java` | Quarkus: Supersonic Subatomic Java. |
+| 16 | [yash-srivastava/Overdrive-release](https://github.com/yash-srivastava/Overdrive-release) | +19 | 489 | `Java` | Advanced Sentry Mode for BYD Vehicles |
+| 17 | [apache/cassandra](https://github.com/apache/cassandra) | +17 | 10.2k | `Java` | Open source transactional distributed database. Linear scalability an… |
+| 18 | [google/gson](https://github.com/google/gson) | +7 | 24.2k | `Java` | A Java serialization/deserialization library to convert Java Objects … |
 
 ### C++
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | +8036 | 58.3k | `C++` | Big AI models on any consumer hardware: one-click install for Windows… |
-| 2 | [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | +2514 | 12.9k | `C++` | A lightweight, cross-platform remote desktop software with support fo… |
-| 3 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | +1879 | 4.8k | `C++` | Local inference engine optimized for NVIDIA Blackwell |
-| 4 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | +1486 | 92.2k | `C++` | Bitcoin Core integration/staging tree |
-| 5 | [incoai/splash](https://github.com/incoai/splash) | +531 | 3.7k | `C++` | A local inference engine for Apple silicon, built around the model. |
-| 6 | [cloudflare/workerd](https://github.com/cloudflare/workerd) | +396 | 9.7k | `C++` | The JavaScript / Wasm runtime that powers Cloudflare Workers |
-| 7 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | +387 | 13.8k | `C++` | OpenVINO™ is an open source toolkit for optimizing and deploying AI i… |
-| 8 | [throneproj/Throne](https://github.com/throneproj/Throne) | +385 | 8.8k | `C++` | Cross-platform GUI proxy utility (Empowered by sing-box) |
-| 9 | [duckdb/duckdb](https://github.com/duckdb/duckdb) | +339 | 43.9k | `C++` | DuckDB is a high-performance analytical database system |
-| 10 | [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | +302 | 56.0k | `C++` | Port of OpenAI's Whisper model in C/C++ |
-| 11 | [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | +284 | 9.4k | `C++` | Mesh optimization library that makes meshes smaller and faster to ren… |
-| 12 | [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) | +270 | 12.9k | `C++` | A multi core friendly rigid body physics and collision detection libr… |
-| 13 | [hypery11/flipper-tesla-fsd](https://github.com/hypery11/flipper-tesla-fsd) | +202 | 1.9k | `C++` | Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, trac… |
-| 14 | [Helldez/BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge) | +201 | 1.5k | `C++` | Run MoE models bigger than your RAM. Frontier-size MoE on a phone, la… |
-| 15 | [SethRobinson/Patchy](https://github.com/SethRobinson/Patchy) | +169 | 1.3k | `C++` | Open-source image editor focused on PSD compatibility and workflows f… |
-| 16 | [ValveSoftware/source-sdk-2013](https://github.com/ValveSoftware/source-sdk-2013) | +58 | 10.2k | `C++` | The 2013 edition of the Source SDK |
-| 17 | [deepseek-ai/FlashMLA](https://github.com/deepseek-ai/FlashMLA) | +32 | 13.4k | `C++` | FlashMLA: Efficient Multi-head Latent Attention Kernels |
+| 1 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | +8593 | 59.5k | `C++` | Big AI models on any consumer hardware: one-click install for Windows… |
+| 2 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | +2308 | 5.5k | `C++` | Local inference engine optimized for NVIDIA Blackwell |
+| 3 | [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | +2241 | 13.3k | `C++` | A lightweight, cross-platform remote desktop software with support fo… |
+| 4 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | +1596 | 138.6k | `C++` | LLM inference in C/C++ |
+| 5 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | +1541 | 92.3k | `C++` | Bitcoin Core integration/staging tree |
+| 6 | [incoai/splash](https://github.com/incoai/splash) | +607 | 3.8k | `C++` | A local inference engine for Apple silicon, built around the model. |
+| 7 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | +439 | 36.4k | `C++` | Official source code of FreeCAD, a free and opensource multiplatform … |
+| 8 | [cloudflare/workerd](https://github.com/cloudflare/workerd) | +396 | 9.7k | `C++` | The JavaScript / Wasm runtime that powers Cloudflare Workers |
+| 9 | [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | +366 | 9.4k | `C++` | Mesh optimization library that makes meshes smaller and faster to ren… |
+| 10 | [throneproj/Throne](https://github.com/throneproj/Throne) | +355 | 8.8k | `C++` | Cross-platform GUI proxy utility (Empowered by sing-box) |
+| 11 | [duckdb/duckdb](https://github.com/duckdb/duckdb) | +315 | 43.9k | `C++` | DuckDB is a high-performance analytical database system |
+| 12 | [noctalia-dev/umbriel](https://github.com/noctalia-dev/umbriel) | +243 | 2.2k | `C++` | A Wayland compositor designed for daily use, with scrolling, dwindle,… |
+| 13 | [Helldez/BigMoeOnEdge](https://github.com/Helldez/BigMoeOnEdge) | +188 | 1.5k | `C++` | Run MoE models bigger than your RAM. Frontier-size MoE on a phone, la… |
+| 14 | [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D) | +160 | 5.2k | `C++` | A high performance, editable terrain system for Godot 4. |
+| 15 | [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish) | +125 | 17.7k | `C++` | A free and strong UCI chess engine |
+| 16 | [f3d-app/f3d](https://github.com/f3d-app/f3d) | +49 | 5.2k | `C++` | Fast and minimalist 3D viewer. |
 
 ### C
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | +392 | 142.0k | `C` | Microsoft PowerToys is a collection of utilities that supercharge pro… |
-| 2 | [jqlang/jq](https://github.com/jqlang/jq) | +240 | 36.7k | `C` | Command-line JSON processor |
-| 3 | [InterceptSuite/ProxyBridge](https://github.com/InterceptSuite/ProxyBridge) | +199 | 7.7k | `C` | Proxy Client to force proxy to any Windows, MacOS, Linux, Android & i… |
-| 4 | [duixcom/Duix-Avatar](https://github.com/duixcom/Duix-Avatar) | +196 | 16.7k | `C` | 🚀 Truly open-source AI avatar(digital human) toolkit for offline vide… |
-| 5 | [curl/curl](https://github.com/curl/curl) | +153 | 43.9k | `C` | A command line tool and library for transferring data with URL syntax… |
-| 6 | [git/git](https://github.com/git/git) | +146 | 64.7k | `C` | Git Source Code Mirror - This is a publish-only repository but pull r… |
-| 7 | [meta/zstd](https://github.com/meta/zstd) | +140 | 28.6k | `C` | Zstandard - Fast real-time compression algorithm |
-| 8 | [valkey-io/valkey](https://github.com/valkey-io/valkey) | +136 | 28.1k | `C` | A flexible distributed key-value database that is optimized for cachi… |
-| 9 | [open-quantum-safe/liboqs](https://github.com/open-quantum-safe/liboqs) | +78 | 3.2k | `C` | C library for prototyping and experimenting with quantum-resistant cr… |
-| 10 | [NVIDIA-RTX/Streamline](https://github.com/NVIDIA-RTX/Streamline) | +70 | 1.5k | `C` | Streamline Integration Framework |
-| 11 | [madler/zlib](https://github.com/madler/zlib) | +52 | 7.4k | `C` | A massively spiffy yet delicately unobtrusive compression library. |
-| 12 | [luka-dev/mib2q-carplay-rgi](https://github.com/luka-dev/mib2q-carplay-rgi) | +50 | 613 | `C` | Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spat… |
-| 13 | [HansKristian-Work/vkd3d-proton](https://github.com/HansKristian-Work/vkd3d-proton) | +17 | 3.1k | `C` | Fork of VKD3D. Development branches for Proton's Direct3D 12 implemen… |
-| 14 | [php/php-src](https://github.com/php/php-src) | — | 41.9k | `C` | The PHP Interpreter |
-| 15 | [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr) | — | 17.3k | `C` | Primary Git Repository for the Zephyr Project. Zephyr is a new genera… |
-| 16 | [FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c) | — | 13.1k | `C` | A 2.78-trillion-parameter Kimi K3 running inference on a single CPU i… |
-| 17 | [openwrt/openwrt](https://github.com/openwrt/openwrt) | — | 29.6k | `C` | This repository is a mirror of https://git.openwrt.org/openwrt/openwr… |
-| 18 | [bol-van/zapret2](https://github.com/bol-van/zapret2) | — | 6.7k | `C` | anti-dpi software |
-| 19 | [Klipper3d/klipper](https://github.com/Klipper3d/klipper) | — | 12.2k | `C` | Klipper is a 3d-printer firmware |
-| 20 | [effekseer/Effekseer](https://github.com/effekseer/Effekseer) | — | 2.5k | `C` | — |
-| 21 | [LiberNT/LiberNT](https://github.com/LiberNT/LiberNT) | — | 2.8k | `C` | A free Windows-compatible Operating System |
-| 22 | [ventoy/Ventoy](https://github.com/ventoy/Ventoy) | — | 81.6k | `C` | A new bootable USB solution. |
-| 23 | [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) | — | 49.8k | `C` | Local code intelligence for developers and AI agents. Connect code, d… |
-| 24 | [tmux/tmux](https://github.com/tmux/tmux) | — | 50.9k | `C` | tmux source code |
-| 25 | [redis/redis](https://github.com/redis/redis) | — | 78.1k | `C` | For developers, who are building real-time data-driven applications, … |
+| 1 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | +403 | 142.0k | `C` | Microsoft PowerToys is a collection of utilities that supercharge pro… |
+| 2 | [xiaojieonly/Ehviewer_CN_SXJ](https://github.com/xiaojieonly/Ehviewer_CN_SXJ) | +325 | 30.2k | `C` | ehviewer，用爱发电，快乐前行 |
+| 3 | [bol-van/zapret2](https://github.com/bol-van/zapret2) | +207 | 6.7k | `C` | anti-dpi software |
+| 4 | [duixcom/Duix-Avatar](https://github.com/duixcom/Duix-Avatar) | +203 | 16.7k | `C` | 🚀 Truly open-source AI avatar(digital human) toolkit for offline vide… |
+| 5 | [meta/zstd](https://github.com/meta/zstd) | +137 | 28.6k | `C` | Zstandard - Fast real-time compression algorithm |
+| 6 | [valkey-io/valkey](https://github.com/valkey-io/valkey) | +136 | 28.1k | `C` | A flexible distributed key-value database that is optimized for cachi… |
+| 7 | [openwrt/openwrt](https://github.com/openwrt/openwrt) | +126 | 29.6k | `C` | This repository is a mirror of https://git.openwrt.org/openwrt/openwr… |
+| 8 | [NVIDIA-RTX/Streamline](https://github.com/NVIDIA-RTX/Streamline) | +94 | 1.6k | `C` | Streamline Integration Framework |
+| 9 | [luka-dev/mib2q-carplay-rgi](https://github.com/luka-dev/mib2q-carplay-rgi) | +70 | 633 | `C` | Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spat… |
+| 10 | [madler/zlib](https://github.com/madler/zlib) | — | 7.4k | `C` | A massively spiffy yet delicately unobtrusive compression library. |
+| 11 | [dikeckaan/mu300-linux](https://github.com/dikeckaan/mu300-linux) | — | 1.1k | `C` | Linux (Ubuntu 24.04/26.04 or OpenWrt) next to Android on the ZTE F50 … |
+| 12 | [bmdhacks/malisx2](https://github.com/bmdhacks/malisx2) | — | 274 | `C` | Vulkan driver for Arm Mali v7, v9 and v11 on the stock kbase kernel d… |
+| 13 | [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr) | — | 17.3k | `C` | Primary Git Repository for the Zephyr Project. Zephyr is a new genera… |
+| 14 | [effekseer/Effekseer](https://github.com/effekseer/Effekseer) | — | 2.5k | `C` | — |
+| 15 | [valinet/ExplorerPatcher](https://github.com/valinet/ExplorerPatcher) | — | 34.5k | `C` | This project aims to enhance the working environment on Windows |
+| 16 | [antirez/ds4](https://github.com/antirez/ds4) | — | 24.6k | `C` | DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and R… |
+| 17 | [facebookincubator/muse-gadget-sdk](https://github.com/facebookincubator/muse-gadget-sdk) | — | 3.1k | `C` | Open source SDK to build Muse gadgets |
+| 18 | [micropython/micropython](https://github.com/micropython/micropython) | — | 22.3k | `C` | MicroPython - a lean and efficient Python implementation for microcon… |
+| 19 | [LiberNT/LiberNT](https://github.com/LiberNT/LiberNT) | — | 2.8k | `C` | A free Windows-compatible Operating System |
+| 20 | [Klipper3d/klipper](https://github.com/Klipper3d/klipper) | — | 12.2k | `C` | Klipper is a 3d-printer firmware |
+| 21 | [apache/nuttx](https://github.com/apache/nuttx) | — | 4.2k | `C` | Apache NuttX is a mature, real-time embedded operating system (RTOS) |
+| 22 | [pgvector/pgvector](https://github.com/pgvector/pgvector) | — | 24.0k | `C` | Open-source vector similarity search for Postgres |
+| 23 | [containers/bubblewrap](https://github.com/containers/bubblewrap) | — | 9.8k | `C` | Low-level unprivileged sandboxing tool used by Flatpak and similar pr… |
 
 ### Ruby
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [mastodon/mastodon](https://github.com/mastodon/mastodon) | +132 | 50.7k | `Ruby` | Your self-hosted, globally interconnected microblogging community |
-| 2 | [docusealco/docuseal](https://github.com/docusealco/docuseal) | +100 | 19.3k | `Ruby` | Open source DocuSign alternative. Create, fill, and sign digital docu… |
-| 3 | [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework) | +59 | 39.8k | `Ruby` | Metasploit Framework |
-| 4 | [discourse/discourse](https://github.com/discourse/discourse) | +51 | 48.2k | `Ruby` | A platform for community discussion. Free, open, simple. |
-| 5 | [ruby/ruby](https://github.com/ruby/ruby) | +35 | 23.9k | `Ruby` | The Ruby Programming Language |
+| 1 | [opf/openproject](https://github.com/opf/openproject) | +206 | 18.1k | `Ruby` | OpenProject is the leading open source project management software fo… |
+| 2 | [mastodon/mastodon](https://github.com/mastodon/mastodon) | +118 | 50.6k | `Ruby` | Your self-hosted, globally interconnected microblogging community |
+| 3 | [docusealco/docuseal](https://github.com/docusealco/docuseal) | +109 | 19.3k | `Ruby` | Open source DocuSign alternative. Create, fill, and sign digital docu… |
+| 4 | [discourse/discourse](https://github.com/discourse/discourse) | +45 | 48.2k | `Ruby` | A platform for community discussion. Free, open, simple. |
+| 5 | [ruby/ruby](https://github.com/ruby/ruby) | +32 | 23.9k | `Ruby` | The Ruby Programming Language |
 | 6 | [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs) | +24 | 39.7k | `Ruby` | API Documentation Browser |
-| 7 | [github-linguist/linguist](https://github.com/github-linguist/linguist) | +22 | 13.8k | `Ruby` | Language Savant. If your repository's language is being reported inco… |
-| 8 | [spree/spree](https://github.com/spree/spree) | +21 | 15.9k | `Ruby` | Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichanne… |
-| 9 | [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core) | +20 | 5.9k | `Ruby` | 🤖 Dependabot's core logic for creating update PRs. |
-| 10 | [ubicloud/ubicloud](https://github.com/ubicloud/ubicloud) | +20 | 12.5k | `Ruby` | Open source alternative to AWS. Elastic compute, block storage (non r… |
-| 11 | [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core) | +19 | 15.7k | `Ruby` | 🍻 Default and OSS formulae (built-from-source packages) for the packa… |
-| 12 | [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask) | +15 | 22.3k | `Ruby` | 🍻 Default casks (upstream binary packages) for the package manager fo… |
-| 13 | [openstreetmap/openstreetmap-website](https://github.com/openstreetmap/openstreetmap-website) | +12 | 2.9k | `Ruby` | The Rails application that powers OpenStreetMap |
-| 14 | [fluent/fluentd](https://github.com/fluent/fluentd) | +9 | 13.6k | `Ruby` | Fluentd: Unified Logging Layer (project under CNCF) |
-| 15 | [forem/forem](https://github.com/forem/forem) | +8 | 22.8k | `Ruby` | For empowering community 🌱 |
-| 16 | [onetimesecret/onetimesecret](https://github.com/onetimesecret/onetimesecret) | +6 | 3.0k | `Ruby` | Read-only mirror of https://gitlab.com/onetimesecret/onetimesecret (d… |
-| 17 | [citation-style-language/styles](https://github.com/citation-style-language/styles) | +3 | 3.9k | `Ruby` | Official repository for Citation Style Language (CSL) citation styles. |
-| 18 | [stripe/stripe-ruby](https://github.com/stripe/stripe-ruby) | +3 | 2.2k | `Ruby` | Ruby library for the Stripe API. |
-| 19 | [chromebrew/chromebrew](https://github.com/chromebrew/chromebrew) | +2 | 2.5k | `Ruby` | Package manager for Chrome OS |
-| 20 | [DataDog/dd-trace-rb](https://github.com/DataDog/dd-trace-rb) | — | 420 | `Ruby` | Datadog's client library for Ruby |
-| 21 | [tmm1/rbtrace](https://github.com/tmm1/rbtrace) | — | 1.7k | `Ruby` | like strace, but for ruby code |
-| 22 | [ruby/gem_rbs_collection](https://github.com/ruby/gem_rbs_collection) | — | 302 | `Ruby` | A collection of RBS for gems. |
-| 23 | [eventmachine/eventmachine](https://github.com/eventmachine/eventmachine) | — | 4.3k | `Ruby` | EventMachine: fast, simple event-processing library for Ruby programs |
+| 7 | [github-linguist/linguist](https://github.com/github-linguist/linguist) | +23 | 13.8k | `Ruby` | Language Savant. If your repository's language is being reported inco… |
+| 8 | [jekyll/jekyll](https://github.com/jekyll/jekyll) | +21 | 51.8k | `Ruby` | 🌐 Jekyll is a blog-aware static site generator in Ruby |
+| 9 | [spree/spree](https://github.com/spree/spree) | +19 | 15.9k | `Ruby` | Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichanne… |
+| 10 | [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core) | +19 | 15.7k | `Ruby` | 🍻 Default and OSS formulae (built-from-source packages) for the packa… |
+| 11 | [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core) | +18 | 5.9k | `Ruby` | 🤖 Dependabot's core logic for creating update PRs. |
+| 12 | [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask) | +16 | 22.3k | `Ruby` | 🍻 Default casks (upstream binary packages) for the package manager fo… |
+| 13 | [modelcontextprotocol/ruby-sdk](https://github.com/modelcontextprotocol/ruby-sdk) | +7 | 974 | `Ruby` | The official Ruby SDK for the Model Context Protocol servers and clie… |
+| 14 | [forem/forem](https://github.com/forem/forem) | +7 | 22.8k | `Ruby` | For empowering community 🌱 |
+| 15 | [citation-style-language/styles](https://github.com/citation-style-language/styles) | +4 | 3.9k | `Ruby` | Official repository for Citation Style Language (CSL) citation styles. |
+| 16 | [DataDog/dd-trace-rb](https://github.com/DataDog/dd-trace-rb) | — | 420 | `Ruby` | Datadog's client library for Ruby |
+| 17 | [chromebrew/chromebrew](https://github.com/chromebrew/chromebrew) | — | 2.5k | `Ruby` | Package manager for Chrome OS |
+| 18 | [ruby/gem_rbs_collection](https://github.com/ruby/gem_rbs_collection) | — | 302 | `Ruby` | A collection of RBS for gems. |
+| 19 | [tmm1/rbtrace](https://github.com/tmm1/rbtrace) | — | 1.7k | `Ruby` | like strace, but for ruby code |
+| 20 | [eventmachine/eventmachine](https://github.com/eventmachine/eventmachine) | — | 4.3k | `Ruby` | EventMachine: fast, simple event-processing library for Ruby programs |
 
 ### PHP
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [coollabsio/coolify](https://github.com/coollabsio/coolify) | +676 | 68.1k | `PHP` | An open-source, self-hostable PaaS alternative to Vercel, Heroku & Ne… |
-| 2 | [metadist/synaplan](https://github.com/metadist/synaplan) | +419 | 1.8k | `PHP` | Own the flow: open-source AI platform for your knowledge, models and … |
-| 3 | [laravel/framework](https://github.com/laravel/framework) | +123 | 35.4k | `PHP` | Laravel is a web application framework with expressive, elegant synta… |
-| 4 | [monicahq/monica](https://github.com/monicahq/monica) | +109 | 26.0k | `PHP` | Personal CRM and backend for your agents. Remember everything about y… |
-| 5 | [nextcloud/server](https://github.com/nextcloud/server) | +94 | 37.8k | `PHP` | ☁️ Nextcloud server, a safe home for all your data |
-| 6 | [symfony/symfony](https://github.com/symfony/symfony) | +83 | 31.5k | `PHP` | The Symfony PHP framework |
-| 7 | [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp) | +80 | 12.4k | `PHP` | Free and Open Source ERP software |
-| 8 | [bagisto/bagisto](https://github.com/bagisto/bagisto) | +74 | 28.5k | `PHP` | Open Source eCommerce & Multi-Vendor Marketplace Platform Built with … |
-| 9 | [filamentphp/filament](https://github.com/filamentphp/filament) | +73 | 32.7k | `PHP` | An open-source framework for building polished, maintainable business… |
-| 10 | [jez500/pricebuddy](https://github.com/jez500/pricebuddy) | +66 | 1.8k | `PHP` | A self hostable app that tracks prices and sends you notifications wh… |
-| 11 | [grokability/snipe-it](https://github.com/grokability/snipe-it) | +57 | 15.4k | `PHP` | A free open source IT asset/license management system |
-| 12 | [MISP/MISP](https://github.com/MISP/MISP) | +42 | 6.8k | `PHP` | MISP (core software) - Open Source Threat Intelligence and Sharing Pl… |
-| 13 | [relaticle/relaticle](https://github.com/relaticle/relaticle) | +17 | 2.0k | `PHP` | Open-source CRM your AI agents can read and update: companies, people… |
-| 14 | [RSS-Bridge/rss-bridge](https://github.com/RSS-Bridge/rss-bridge) | +17 | 9.4k | `PHP` | The RSS feed for websites missing it |
-| 15 | [freescout-help-desk/freescout](https://github.com/freescout-help-desk/freescout) | +15 | 4.7k | `PHP` | FreeScout — Free self-hosted help desk & shared mailbox (Zendesk / He… |
-| 16 | [vimeo/psalm](https://github.com/vimeo/psalm) | +12 | 5.9k | `PHP` | A PHP static analysis tool for finding errors and security vulnerabil… |
-| 17 | [phpmyadmin/phpmyadmin](https://github.com/phpmyadmin/phpmyadmin) | +11 | 8.0k | `PHP` | A web interface for MySQL and MariaDB |
-| 18 | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | +8 | 1.0k | `PHP` | Free, open-source church management software for people, families, gr… |
-| 19 | [wp-cli/wp-cli](https://github.com/wp-cli/wp-cli) | +7 | 5.2k | `PHP` | ⚙️ WP-CLI framework |
-| 20 | [Automattic/jetpack](https://github.com/Automattic/jetpack) | +2 | 1.9k | `PHP` | Security, performance, marketing, and design tools — Jetpack is made … |
+| 1 | [coollabsio/coolify](https://github.com/coollabsio/coolify) | +639 | 68.1k | `PHP` | An open-source, self-hostable PaaS alternative to Vercel, Heroku & Ne… |
+| 2 | [metadist/synaplan](https://github.com/metadist/synaplan) | +377 | 1.8k | `PHP` | Own the flow: open-source AI platform for your knowledge, models and … |
+| 3 | [monicahq/monica](https://github.com/monicahq/monica) | +120 | 26.0k | `PHP` | Personal CRM and backend for your agents. Remember everything about y… |
+| 4 | [nextcloud/server](https://github.com/nextcloud/server) | +96 | 37.8k | `PHP` | ☁️ Nextcloud server, a safe home for all your data |
+| 5 | [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii) | +90 | 25.5k | `PHP` | Firefly III: a personal finances manager |
+| 6 | [bagisto/bagisto](https://github.com/bagisto/bagisto) | +85 | 28.5k | `PHP` | Open Source eCommerce & Multi-Vendor Marketplace Platform Built with … |
+| 7 | [unopim/unopim](https://github.com/unopim/unopim) | +80 | 11.2k | `PHP` | Open source Product Information Management (PIM) and Digital Asset Ma… |
+| 8 | [filamentphp/filament](https://github.com/filamentphp/filament) | +70 | 32.7k | `PHP` | An open-source framework for building polished, maintainable business… |
+| 9 | [symfony/symfony](https://github.com/symfony/symfony) | +68 | 31.5k | `PHP` | The Symfony PHP framework |
+| 10 | [lizhipay/acg-faka](https://github.com/lizhipay/acg-faka) | +63 | 6.1k | `PHP` | 个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡 |
+| 11 | [grokability/snipe-it](https://github.com/grokability/snipe-it) | +61 | 15.4k | `PHP` | A free open source IT asset/license management system |
+| 12 | [mautic/mautic](https://github.com/mautic/mautic) | +46 | 11.2k | `PHP` | Mautic: Open Source Marketing Automation Software. |
+| 13 | [digininja/DVWA](https://github.com/digininja/DVWA) | +44 | 14.2k | `PHP` | Damn Vulnerable Web Application (DVWA) |
+| 14 | [MISP/MISP](https://github.com/MISP/MISP) | +43 | 6.8k | `PHP` | MISP (core software) - Open Source Threat Intelligence and Sharing Pl… |
+| 15 | [openemr/openemr](https://github.com/openemr/openemr) | +38 | 5.7k | `PHP` | The most popular open source electronic health records and medical pr… |
+| 16 | [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) | +33 | 8.0k | `PHP` | Dolibarr ERP CRM is a modern software package to manage your company … |
+| 17 | [vimeo/psalm](https://github.com/vimeo/psalm) | +12 | 5.9k | `PHP` | A PHP static analysis tool for finding errors and security vulnerabil… |
+| 18 | [phpmyadmin/phpmyadmin](https://github.com/phpmyadmin/phpmyadmin) | +10 | 8.0k | `PHP` | A web interface for MySQL and MariaDB |
+| 19 | [joomla/joomla-cms](https://github.com/joomla/joomla-cms) | +8 | 5.2k | `PHP` | Home of the Joomla! Content Management System |
+| 20 | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | +6 | 1.0k | `PHP` | Free, open-source church management software for people, families, gr… |
 | 21 | [DataDog/dd-trace-php](https://github.com/DataDog/dd-trace-php) | — | 559 | `PHP` | Datadog PHP Clients |
-| 22 | [phpstan/phpstan-src](https://github.com/phpstan/phpstan-src) | — | 404 | `PHP` | PHPStan's source code. This is where development happens. Check https… |
 
 ### Swift
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | +567 | 120.5k | `Swift` |  This project is dedicated to collecting high-quality macOS software… |
-| 2 | [momenbasel/PureMac](https://github.com/momenbasel/PureMac) | +342 | 8.4k | `Swift` | Free, open-source macOS cleaner. CleanMyMac alternative with zero tel… |
-| 3 | [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) | +209 | 17.3k | `Swift` | Run a virtual iPhone on an Apple Silicon Mac. |
-| 4 | [steipete/CodexBar](https://github.com/steipete/CodexBar) | +165 | 23.7k | `Swift` | Show usage stats for OpenAI Codex and Claude Code, without having to … |
-| 5 | [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) | +111 | 30.5k | `Swift` | Move and resize windows on macOS with keyboard shortcuts and snap are… |
-| 6 | [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS) | +101 | 9.6k | `Swift` | Telegram-iOS |
-| 7 | [openai/tart](https://github.com/openai/tart) | +97 | 8.2k | `Swift` | macOS and Linux VMs on Apple Silicon to use in CI and other automatio… |
-| 8 | [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat) | +82 | 37.3k | `Swift` | bluetooth mesh chat, IRC vibes |
-| 9 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | +78 | 209 | `Swift` | — |
-| 10 | [swiftlang/swift](https://github.com/swiftlang/swift) | +63 | 70.7k | `Swift` | The Swift Programming Language |
-| 11 | [kaishi00/hermes-conduit](https://github.com/kaishi00/hermes-conduit) | +63 | 811 | `Swift` | Conduit — native SwiftUI iOS client for Hermes Agent |
-| 12 | [osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus) | +48 | 8.3k | `Swift` | Own your AI. The open-source agent harness for macOS. Run local or cl… |
-| 13 | [ChrisMack32/Locus](https://github.com/ChrisMack32/Locus) | +48 | 750 | `Swift` | Free open-source iPhone location teleport (MIT) |
-| 14 | [groue/GRDB.swift](https://github.com/groue/GRDB.swift) | +9 | 8.8k | `Swift` | A toolkit for SQLite databases, with a focus on application developme… |
-| 15 | [DataDog/dd-sdk-ios](https://github.com/DataDog/dd-sdk-ios) | +2 | 292 | `Swift` | Datadog SDK for iOS - Swift and Objective-C. |
+| 1 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | +560 | 120.6k | `Swift` |  This project is dedicated to collecting high-quality macOS software… |
+| 2 | [momenbasel/PureMac](https://github.com/momenbasel/PureMac) | +358 | 8.4k | `Swift` | Free, open-source macOS cleaner. CleanMyMac alternative with zero tel… |
+| 3 | [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) | +191 | 17.4k | `Swift` | Run a virtual iPhone on an Apple Silicon Mac. |
+| 4 | [youshen2/MeloX](https://github.com/youshen2/MeloX) | +129 | 708 | `Swift` | 专为 iOS 和 MacOS 原生开发的第三方网易云客户端，使用 SwiftUI 并基于液体玻璃设计，参考 iOS 26.6 / MacO… |
+| 5 | [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) | +112 | 30.5k | `Swift` | Move and resize windows on macOS with keyboard shortcuts and snap are… |
+| 6 | [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS) | +105 | 9.6k | `Swift` | Telegram-iOS |
+| 7 | [openai/tart](https://github.com/openai/tart) | +100 | 8.2k | `Swift` | macOS and Linux VMs on Apple Silicon to use in CI and other automatio… |
+| 8 | [vsouza/awesome-ios](https://github.com/vsouza/awesome-ios) | +99 | 54.3k | `Swift` | A curated list of awesome iOS ecosystem, including Objective-C and Sw… |
+| 9 | [maxgoedjen/secretive](https://github.com/maxgoedjen/secretive) | +92 | 9.7k | `Swift` | Protect your SSH keys with your Mac's Secure Enclave |
+| 10 | [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat) | +81 | 37.3k | `Swift` | bluetooth mesh chat, IRC vibes |
+| 11 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | +78 | 211 | `Swift` | — |
+| 12 | [kaishi00/hermes-conduit](https://github.com/kaishi00/hermes-conduit) | +64 | 820 | `Swift` | Conduit — native SwiftUI iOS client for Hermes Agent |
+| 13 | [swiftlang/swift](https://github.com/swiftlang/swift) | +54 | 70.7k | `Swift` | The Swift Programming Language |
+| 14 | [osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus) | +48 | 8.3k | `Swift` | Own your AI. The open-source agent harness for macOS. Run local or cl… |
+| 15 | [ChrisMack32/Locus](https://github.com/ChrisMack32/Locus) | +47 | 753 | `Swift` | Free open-source iPhone location teleport (MIT) |
+| 16 | [openclaw/Peekaboo](https://github.com/openclaw/Peekaboo) | +38 | 5.6k | `Swift` | Peekaboo is a macOS CLI & optional MCP server that enables AI agents … |
 
 ### Kotlin
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) | +1596 | 5.3k | `Kotlin` | A modern, cool, sleek music player. made with <3 |
-| 2 | [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) | +821 | 3.3k | `Kotlin` | Made for listening, not logging in. Levyra is an open-source music pl… |
-| 3 | [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next) | +676 | 3.4k | `Kotlin` | A feature-rich Shizuku fork with improved setup, reliability, UI, and… |
-| 4 | [NihilDigit/piko](https://github.com/NihilDigit/piko) | +449 | 1.7k | `Kotlin` | 优雅、易用、高性能的 PikPak 客户端 \| An elegant, easy-to-use, high-performance Pik… |
-| 5 | [N3urda/hongguoTV](https://github.com/N3urda/hongguoTV) | +384 | 2.4k | `Kotlin` | 安卓 TV 红果短剧客户端 |
-| 6 | [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager) | +286 | 11.4k | `Kotlin` | Morphe app patcher for Android |
-| 7 | [SimonSchubert/omalauncher](https://github.com/SimonSchubert/omalauncher) | +273 | 1.2k | `Kotlin` | Agentic Android launcher: build your own apps and widgets with AI age… |
-| 8 | [freestylefly/WeChatBridge](https://github.com/freestylefly/WeChatBridge) | +218 | 2.8k | `Kotlin` | 微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具 |
-| 9 | [RookieEnough/Orion-Store](https://github.com/RookieEnough/Orion-Store) | +190 | 4.7k | `Kotlin` | The ultimate home for Open Source and Cleaned apps. OrionStore offers… |
-| 10 | [throneproj/ThroneForAndroid](https://github.com/throneproj/ThroneForAndroid) | +178 | 1.3k | `Kotlin` | Android GUI proxy utility (Empowered by sing-box) |
-| 11 | [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) | +85 | 701 | `Kotlin` | Turn a private Telegram channel into your personal cloud drive. Andro… |
+| 1 | [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) | +2031 | 5.8k | `Kotlin` | A modern, cool, sleek music player. made with <3 |
+| 2 | [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid) | +1459 | 2.4k | `Kotlin` | Turn an old Android phone into a home server: SSH, web hosting, Jelly… |
+| 3 | [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) | +731 | 3.6k | `Kotlin` | Made for listening, not logging in. Levyra is an open-source music pl… |
+| 4 | [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next) | +730 | 3.5k | `Kotlin` | A feature-rich Shizuku fork with improved setup, reliability, UI, and… |
+| 5 | [NihilDigit/piko](https://github.com/NihilDigit/piko) | +540 | 1.8k | `Kotlin` | 优雅、易用、高性能的 PikPak 客户端 \| An elegant, easy-to-use, high-performance Pik… |
+| 6 | [justshivv/Opentune](https://github.com/justshivv/Opentune) | +400 | 1.0k | `Kotlin` | A free, open-source Android music app with no ads, synced lyrics, bac… |
+| 7 | [SimonSchubert/omalauncher](https://github.com/SimonSchubert/omalauncher) | +363 | 1.3k | `Kotlin` | Agentic Android launcher: build your own apps and widgets with AI age… |
+| 8 | [pppscn/SmsForwarder](https://github.com/pppscn/SmsForwarder) | +231 | 29.4k | `Kotlin` | 短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群… |
+| 9 | [EchoMusicApp/Echo-Music](https://github.com/EchoMusicApp/Echo-Music) | +218 | 3.2k | `Kotlin` | A free, open-source YouTube Music client for Android. |
+| 10 | [freestylefly/WeChatBridge](https://github.com/freestylefly/WeChatBridge) | +214 | 2.8k | `Kotlin` | 微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具 |
+| 11 | [throneproj/ThroneForAndroid](https://github.com/throneproj/ThroneForAndroid) | +152 | 1.3k | `Kotlin` | Android GUI proxy utility (Empowered by sing-box) |
+| 12 | [google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) | +131 | 25.7k | `Kotlin` | A gallery that showcases on-device ML/GenAI use cases and allows peop… |
+| 13 | [mobile-dev-inc/Maestro](https://github.com/mobile-dev-inc/Maestro) | +94 | 16.7k | `Kotlin` | Painless E2E Automation for Mobile and Web |
+| 14 | [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) | +85 | 714 | `Kotlin` | Turn a private Telegram channel into your personal cloud drive. Andro… |
+| 15 | [ktorio/ktor](https://github.com/ktorio/ktor) | +21 | 14.6k | `Kotlin` | Framework for quickly creating connected applications in Kotlin with … |
 
 ### Shell
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | +5994 | 343.3k | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
-| 2 | [obra/superpowers](https://github.com/obra/superpowers) | +4770 | 335.2k | `Shell` | An agentic skills framework & software development methodology that w… |
-| 3 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | +1848 | 57.5k | `Shell` | Teach your agent to use Obsidian and open formats including Markdown,… |
-| 4 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | +1255 | 173.8k | `Shell` | A complete AI agency at your fingertips - From frontend wizards to Re… |
-| 5 | [Ryze-AI-Adgent/open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) | +1103 | 11.8k | `Shell` | Claude skills for SEO audits, keyword research, rank tracking, and AI… |
-| 6 | [omacom/omarchy](https://github.com/omacom/omarchy) | +476 | 48.3k | `Shell` | Beautiful, Modern & Opinionated Linux |
-| 7 | [hotyue/IP-Sentinel](https://github.com/hotyue/IP-Sentinel) | +417 | 2.6k | `Shell` | IP-Sentinel 是一款轻量化、模块化的分布式 VPS 资产养护系统，通过地理位置信号锚定与高拟真本土流量注入，精准解决 IP 定位… |
-| 8 | [wondelai/skills](https://github.com/wondelai/skills) | +357 | 3.2k | `Shell` | Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks … |
-| 9 | [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) | +338 | 62.6k | `Shell` | A black hole for Internet advertisements |
-| 10 | [HQarroum/docker-android](https://github.com/HQarroum/docker-android) | +221 | 8.0k | `Shell` | 🤖 A minimal and customizable Docker image running the Android emulato… |
-| 11 | [dockur/macos](https://github.com/dockur/macos) | +198 | 22.0k | `Shell` | macOS inside a Docker container. |
-| 12 | [IceWhaleTech/ZimaOS](https://github.com/IceWhaleTech/ZimaOS) | +91 | 3.2k | `Shell` | A Simplified, Focused and Open NAS OS_ |
-| 13 | [EpicGames/unreal-engine-skills-for-claude-code-plugin](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin) | +72 | 2.1k | `Shell` | — |
-| 14 | [termux/termux-packages](https://github.com/termux/termux-packages) | +52 | 17.5k | `Shell` | A package build system for Termux. |
+| 1 | [mattpocock/skills](https://github.com/mattpocock/skills) | +6009 | 344.1k | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
+| 2 | [obra/superpowers](https://github.com/obra/superpowers) | +4359 | 335.8k | `Shell` | An agentic skills framework & software development methodology that w… |
+| 3 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | +1864 | 57.8k | `Shell` | Teach your agent to use Obsidian and open formats including Markdown,… |
+| 4 | [Ryze-AI-Adgent/open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) | +1087 | 11.8k | `Shell` | Claude skills for SEO audits, keyword research, rank tracking, and AI… |
+| 5 | [omacom/omarchy](https://github.com/omacom/omarchy) | +456 | 48.4k | `Shell` | Beautiful, Modern & Opinionated Linux |
+| 6 | [wondelai/skills](https://github.com/wondelai/skills) | +402 | 3.3k | `Shell` | Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks … |
+| 7 | [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) | +351 | 62.7k | `Shell` | A black hole for Internet advertisements |
+| 8 | [hotyue/IP-Sentinel](https://github.com/hotyue/IP-Sentinel) | +286 | 2.6k | `Shell` | IP-Sentinel 是一款轻量化、模块化的分布式 VPS 资产养护系统，通过地理位置信号锚定与高拟真本土流量注入，精准解决 IP 定位… |
+| 9 | [dockur/macos](https://github.com/dockur/macos) | +242 | 22.0k | `Shell` | macOS inside a Docker container. |
+| 10 | [rawfilejson/awesome-osint-arsenal](https://github.com/rawfilejson/awesome-osint-arsenal) | +186 | 4.6k | `Shell` | OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, … |
+| 11 | [HQarroum/docker-android](https://github.com/HQarroum/docker-android) | +183 | 8.0k | `Shell` | 🤖 A minimal and customizable Docker image running the Android emulato… |
+| 12 | [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) | +141 | 28.5k | `Shell` | Persistent file-based planning for AI coding agents and long-running … |
+| 13 | [a2aproject/A2A](https://github.com/a2aproject/A2A) | +117 | 26.9k | `Shell` | Agent2Agent (A2A) is an open protocol enabling communication and inte… |
+| 14 | [EpicGames/unreal-engine-skills-for-claude-code-plugin](https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin) | +80 | 2.1k | `Shell` | — |
+| 15 | [InfinityLoop1308/PipePipe](https://github.com/InfinityLoop1308/PipePipe) | +62 | 7.4k | `Shell` | An open-source Android app to let you browse YouTube and other servic… |
+| 16 | [hq450/fancyss](https://github.com/hq450/fancyss) | +24 | 13.9k | `Shell` | fancyss is a project providing tools to across the GFW on asuswrt/mer… |
+| 17 | [google/oss-fuzz](https://github.com/google/oss-fuzz) | +24 | 13.0k | `Shell` | OSS-Fuzz - continuous fuzzing for open source software. |
+| 18 | [bioconda/bioconda-recipes](https://github.com/bioconda/bioconda-recipes) | +3 | 1.9k | `Shell` | Conda recipes for the bioconda channel. |
 
 ## By Project Type
 
@@ -406,232 +415,240 @@ Sourced from `github.com/trending?since=weekly` (overall + 14 language pages). U
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | +7394 | 10.3k | `Python` | Agent skill: design any process, idea, or problem into an ICM workspa… |
-| 2 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | +6593 | 35.2k | `Go` | ARTEX: AI autonomous penetration testing system. Self-hosted, model-a… |
-| 3 | [mattpocock/skills](https://github.com/mattpocock/skills) | +5994 | 343.3k | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
-| 4 | [thesysdev/openui](https://github.com/thesysdev/openui) | +5688 | 21.9k | `TypeScript` | The Open Standard for Generative UI |
-| 5 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | +5551 | 36.9k | `Python` | A Claude Code skill bundle for bug hunting and external red-team work… |
-| 6 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | +5277 | 319.8k | `JavaScript` | The agent harness performance optimization system. Skills, instincts,… |
-| 7 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | +4283 | 106.5k | `JavaScript` | Turn any idea, plan, or codebase into an interactive diagram or one-p… |
-| 8 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | +3943 | 81.0k | `HTML` | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Curs… |
-| 9 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | +3360 | 23.5k | `Python` | AutoClip｜The open-source OpusClip alternative — local-first AI clippi… |
-| 10 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | +2843 | 78.3k | `Python` | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 … |
-| 11 | [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | +2514 | 12.9k | `C++` | A lightweight, cross-platform remote desktop software with support fo… |
-| 12 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | +2222 | 17.5k | `TypeScript` | A library of Agent Skills designed to work with the Stitch MCP server… |
-| 13 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | +2125 | 62.5k | `TypeScript` | Chrome DevTools for coding agents |
-| 14 | [p-e-w/heretic](https://github.com/p-e-w/heretic) | +1942 | 46.5k | `Python` | Training-free language model modification: Remove censorship, suppres… |
-| 15 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | +1907 | 82.7k | `Python` | Local UI to run and train LLMs and diffusion models. Supports GGUF, M… |
-| 16 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | +1848 | 57.5k | `Shell` | Teach your agent to use Obsidian and open formats including Markdown,… |
-| 17 | [trycua/cua](https://github.com/trycua/cua) | +1522 | 35.2k | `Rust` | Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, … |
-| 18 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | +1484 | 65.3k | `JavaScript` | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO… |
-| 19 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | +1255 | 173.8k | `Shell` | A complete AI agency at your fingertips - From frontend wizards to Re… |
-| 20 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | +1143 | 33.0k | `JavaScript` | Make Any Website your CLI & automate your logged-in Chrome for AI age… |
-| 21 | [Ryze-AI-Adgent/open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) | +1103 | 11.8k | `Shell` | Claude skills for SEO audits, keyword research, rank tracking, and AI… |
-| 22 | [jundot/omlx](https://github.com/jundot/omlx) | +1007 | 25.2k | `Python` | LLM inference server with continuous batching & SSD caching for Apple… |
-| 23 | [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | +604 | 4.3k | `Go` | The cross-harness, self-improving memory layer for AI agents. Join ou… |
-| 24 | [incoai/splash](https://github.com/incoai/splash) | +531 | 3.7k | `C++` | A local inference engine for Apple silicon, built around the model. |
-| 25 | [metadist/synaplan](https://github.com/metadist/synaplan) | +419 | 1.8k | `PHP` | Own the flow: open-source AI platform for your knowledge, models and … |
+| 1 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | +8064 | 10.8k | `Python` | Agent skill: design any process, idea, or problem into an ICM workspa… |
+| 2 | [thesysdev/openui](https://github.com/thesysdev/openui) | +6157 | 22.3k | `TypeScript` | The Open Standard for Generative UI |
+| 3 | [mattpocock/skills](https://github.com/mattpocock/skills) | +6009 | 344.1k | `Shell` | Skills for Real Engineers. Straight from my .agents directory. |
+| 4 | [affaan-m/ECC](https://github.com/affaan-m/ECC) | +5239 | 320.6k | `JavaScript` | The agent harness performance optimization system. Skills, instincts,… |
+| 5 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | +4378 | 107.2k | `JavaScript` | Turn any idea, plan, or codebase into an interactive diagram or one-p… |
+| 6 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | +3117 | 27.7k | `JavaScript` | A toolbox of film styles made in code for Claude Code: 99 ready to us… |
+| 7 | [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk) | +2241 | 13.3k | `C++` | A lightweight, cross-platform remote desktop software with support fo… |
+| 8 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | +2189 | 83.1k | `Python` | Local UI to run and train LLMs and diffusion models. Supports GGUF, M… |
+| 9 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | +1864 | 57.8k | `Shell` | Teach your agent to use Obsidian and open formats including Markdown,… |
+| 10 | [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) | +1723 | 10.2k | `Python` | Sellbird (formerly Harvey): the open-source outreach platform that ru… |
+| 11 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | +1596 | 138.6k | `C++` | LLM inference in C/C++ |
+| 12 | [trycua/cua](https://github.com/trycua/cua) | +1495 | 35.4k | `Rust` | Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, … |
+| 13 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | +1488 | 33.1k | `JavaScript` | Make Any Website your CLI & automate your logged-in Chrome for AI age… |
+| 14 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | +1448 | 65.6k | `JavaScript` | Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO… |
+| 15 | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | +1268 | 84.0k | `TypeScript` | 🌊 The original agent harness. Deploy intelligent multi-player swarms,… |
+| 16 | [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | +1204 | 6.9k | `TypeScript` | The all-in-one local AI studio for your desktop: chat, image and vide… |
+| 17 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | +1119 | 21.2k | `Python` | Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开… |
+| 18 | [jundot/omlx](https://github.com/jundot/omlx) | +1097 | 25.3k | `Python` | LLM inference server with continuous batching & SSD caching for Apple… |
+| 19 | [Ryze-AI-Adgent/open-seo-mcp-claude-skills](https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills) | +1087 | 11.8k | `Shell` | Claude skills for SEO audits, keyword research, rank tracking, and AI… |
+| 20 | [ollama/ollama](https://github.com/ollama/ollama) | +1040 | 189.8k | `Go` | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-os… |
+| 21 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | +904 | 147.5k | `Python` | 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. |
+| 22 | [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | +654 | 4.4k | `Go` | The cross-harness, self-improving memory layer for AI agents. Join ou… |
+| 23 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | +652 | 35.7k | `JavaScript` | Free, local plugin that keeps tool output out of your coding agent's … |
+| 24 | [incoai/splash](https://github.com/incoai/splash) | +607 | 3.8k | `C++` | A local inference engine for Apple silicon, built around the model. |
+| 25 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | +570 | 92.0k | `TypeScript` | Open-source real-time global intelligence dashboard, REST API, and MC… |
 
 ### AI / ML
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | +8036 | 58.3k | `C++` | Big AI models on any consumer hardware: one-click install for Windows… |
-| 2 | [obra/superpowers](https://github.com/obra/superpowers) | +4770 | 335.2k | `Shell` | An agentic skills framework & software development methodology that w… |
-| 3 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | +3172 | 13.9k | `Rust` | Open source inference engine that spreads models across your GPU, RAM… |
-| 4 | [yc-software/qm](https://github.com/yc-software/qm) | +392 | 16.6k | `TypeScript` | Multiplayer agent harness for teams |
-| 5 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | +387 | 13.8k | `C++` | OpenVINO™ is an open source toolkit for optimizing and deploying AI i… |
-| 6 | [FareedKhan-dev/kimi-k3-in-c](https://github.com/FareedKhan-dev/kimi-k3-in-c) | — | 13.1k | `C` | A 2.78-trillion-parameter Kimi K3 running inference on a single CPU i… |
+| 1 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | +8593 | 59.5k | `C++` | Big AI models on any consumer hardware: one-click install for Windows… |
+| 2 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | +4609 | 15.8k | `Rust` | Open source inference engine that spreads models across your GPU, RAM… |
+| 3 | [obra/superpowers](https://github.com/obra/superpowers) | +4359 | 335.8k | `Shell` | An agentic skills framework & software development methodology that w… |
+| 4 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | +439 | 36.4k | `C++` | Official source code of FreeCAD, a free and opensource multiplatform … |
+| 5 | [google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) | +131 | 25.7k | `Kotlin` | A gallery that showcases on-device ML/GenAI use cases and allows peop… |
+| 6 | [amazon-science/chronos-forecasting](https://github.com/amazon-science/chronos-forecasting) | +115 | 6.5k | `Python` | Chronos: Pretrained Models for Time Series Forecasting |
 
 ### Web Framework
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | +1525 | 82.7k | `TypeScript` | There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) i… |
-| 2 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | +1051 | 4.0k | `TypeScript` | Self-hostable CRM template for WhatsApp — shared inbox, contacts, sal… |
-| 3 | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | +554 | 43.8k | `Python` | A community-maintained Python framework for creating mathematical ani… |
-| 4 | [yuaotian/antigravity-proxy](https://github.com/yuaotian/antigravity-proxy) | +483 | 6.8k | `JavaScript` | 🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy… |
-| 5 | [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline) | +439 | 4.7k | `TypeScript` | Isometric line figures that answer the pointer. For React and for any… |
-| 6 | [greensock/GSAP](https://github.com/greensock/GSAP) | +420 | 32.1k | `JavaScript` | GSAP (GreenSock Animation Platform): high-performance JavaScript anim… |
-| 7 | [laravel/framework](https://github.com/laravel/framework) | +123 | 35.4k | `PHP` | Laravel is a web application framework with expressive, elegant synta… |
-| 8 | [docusealco/docuseal](https://github.com/docusealco/docuseal) | +100 | 19.3k | `Ruby` | Open source DocuSign alternative. Create, fill, and sign digital docu… |
-| 9 | [openai/tart](https://github.com/openai/tart) | +97 | 8.2k | `Swift` | macOS and Linux VMs on Apple Silicon to use in CI and other automatio… |
-| 10 | [symfony/symfony](https://github.com/symfony/symfony) | +83 | 31.5k | `PHP` | The Symfony PHP framework |
-| 11 | [bagisto/bagisto](https://github.com/bagisto/bagisto) | +74 | 28.5k | `PHP` | Open Source eCommerce & Multi-Vendor Marketplace Platform Built with … |
-| 12 | [filamentphp/filament](https://github.com/filamentphp/filament) | +73 | 32.7k | `PHP` | An open-source framework for building polished, maintainable business… |
-| 13 | [NVIDIA-RTX/Streamline](https://github.com/NVIDIA-RTX/Streamline) | +70 | 1.5k | `C` | Streamline Integration Framework |
-| 14 | [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework) | +59 | 39.8k | `Ruby` | Metasploit Framework |
-| 15 | [luka-dev/mib2q-carplay-rgi](https://github.com/luka-dev/mib2q-carplay-rgi) | +50 | 613 | `C` | Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spat… |
-| 16 | [alibaba/spring-ai-alibaba](https://github.com/alibaba/spring-ai-alibaba) | +33 | 11.2k | `Java` | Agentic AI Framework for Java Developers |
-| 17 | [Automattic/jetpack](https://github.com/Automattic/jetpack) | +2 | 1.9k | `PHP` | Security, performance, marketing, and design tools — Jetpack is made … |
+| 1 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | +1118 | 4.2k | `TypeScript` | Self-hostable CRM template for WhatsApp — shared inbox, contacts, sal… |
+| 2 | [laravel/rust](https://github.com/laravel/rust) | +987 | 3.1k | `TypeScript` | Laravel Rust is a full-stack web framework for ambitious applications. |
+| 3 | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | +556 | 43.8k | `Python` | A community-maintained Python framework for creating mathematical ani… |
+| 4 | [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline) | +450 | 4.7k | `TypeScript` | Isometric line figures that answer the pointer. For React and for any… |
+| 5 | [laravel/rust-framework](https://github.com/laravel/rust-framework) | +366 | 1.2k | `Rust` | Laravel is a web application framework for building ambitious applica… |
+| 6 | [prettier/prettier](https://github.com/prettier/prettier) | +344 | 52.8k | `JavaScript` | Prettier is an opinionated code formatter. |
+| 7 | [honojs/hono](https://github.com/honojs/hono) | +262 | 33.5k | `TypeScript` | Web framework built on Web Standards |
+| 8 | [noctalia-dev/umbriel](https://github.com/noctalia-dev/umbriel) | +243 | 2.2k | `C++` | A Wayland compositor designed for daily use, with scrolling, dwindle,… |
+| 9 | [docusealco/docuseal](https://github.com/docusealco/docuseal) | +109 | 19.3k | `Ruby` | Open source DocuSign alternative. Create, fill, and sign digital docu… |
+| 10 | [openai/tart](https://github.com/openai/tart) | +100 | 8.2k | `Swift` | macOS and Linux VMs on Apple Silicon to use in CI and other automatio… |
+| 11 | [NVIDIA-RTX/Streamline](https://github.com/NVIDIA-RTX/Streamline) | +94 | 1.6k | `C` | Streamline Integration Framework |
+| 12 | [bagisto/bagisto](https://github.com/bagisto/bagisto) | +85 | 28.5k | `PHP` | Open Source eCommerce & Multi-Vendor Marketplace Platform Built with … |
+| 13 | [luka-dev/mib2q-carplay-rgi](https://github.com/luka-dev/mib2q-carplay-rgi) | +70 | 633 | `C` | Better CarPlay for MHI2Q! Wireless, Cluster Map, HUD Projection, Spat… |
+| 14 | [filamentphp/filament](https://github.com/filamentphp/filament) | +70 | 32.7k | `PHP` | An open-source framework for building polished, maintainable business… |
+| 15 | [symfony/symfony](https://github.com/symfony/symfony) | +68 | 31.5k | `PHP` | The Symfony PHP framework |
+| 16 | [SeleniumHQ/selenium](https://github.com/SeleniumHQ/selenium) | +25 | 34.6k | `Java` | A browser automation framework and ecosystem. |
+| 17 | [hq450/fancyss](https://github.com/hq450/fancyss) | +24 | 13.9k | `Shell` | fancyss is a project providing tools to across the GFW on asuswrt/mer… |
+| 18 | [ktorio/ktor](https://github.com/ktorio/ktor) | +21 | 14.6k | `Kotlin` | Framework for quickly creating connected applications in Kotlin with … |
+| 19 | [containers/bubblewrap](https://github.com/containers/bubblewrap) | — | 9.8k | `C` | Low-level unprivileged sandboxing tool used by Flatpak and similar pr… |
 
 ### CLI / DevTool
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [stablyai/orca](https://github.com/stablyai/orca) | +17137 | 168.1k | `TypeScript` | Orca lets you run a fleet of bots with your own subscription (e.g. Cl… |
-| 2 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | +3692 | 82.6k | `Python` | The #1 agentic social search engine. AI agent skill that researches a… |
-| 3 | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | +2245 | 65.7k | `Python` | A skill to stop your coding agent from burying the answer. ADHD-frien… |
-| 4 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | +392 | 142.0k | `C` | Microsoft PowerToys is a collection of utilities that supercharge pro… |
-| 5 | [FiloSottile/age](https://github.com/FiloSottile/age) | +286 | 24.9k | `Go` | A simple, modern and secure encryption tool (and Go library) with sma… |
-| 6 | [tinygo-org/tinygo](https://github.com/tinygo-org/tinygo) | +248 | 18.2k | `Go` | Go compiler for small places. Microcontrollers, WebAssembly (WASM/WAS… |
-| 7 | [jqlang/jq](https://github.com/jqlang/jq) | +240 | 36.7k | `C` | Command-line JSON processor |
-| 8 | [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) | +209 | 17.3k | `Swift` | Run a virtual iPhone on an Apple Silicon Mac. |
-| 9 | [duixcom/Duix-Avatar](https://github.com/duixcom/Duix-Avatar) | +196 | 16.7k | `C` | 🚀 Truly open-source AI avatar(digital human) toolkit for offline vide… |
-| 10 | [RookieEnough/Orion-Store](https://github.com/RookieEnough/Orion-Store) | +190 | 4.7k | `Kotlin` | The ultimate home for Open Source and Cleaned apps. OrionStore offers… |
-| 11 | [charmbracelet/glow](https://github.com/charmbracelet/glow) | +172 | 28.4k | `Go` | Render markdown on the CLI, with pizzazz! 💅🏻 |
-| 12 | [curl/curl](https://github.com/curl/curl) | +153 | 43.9k | `C` | A command line tool and library for transferring data with URL syntax… |
-| 13 | [git/git](https://github.com/git/git) | +146 | 64.7k | `C` | Git Source Code Mirror - This is a publish-only repository but pull r… |
+| 1 | [stablyai/orca](https://github.com/stablyai/orca) | +17969 | 171.7k | `TypeScript` | Orca lets you run a fleet of bots with your own subscription (e.g. Cl… |
+| 2 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | +3451 | 83.1k | `Python` | The #1 agentic social search engine. AI agent skill that researches a… |
+| 3 | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | +2246 | 65.9k | `Python` | A skill to stop your coding agent from burying the answer. ADHD-frien… |
+| 4 | [grapedjuice/ytm-rs](https://github.com/grapedjuice/ytm-rs) | +1547 | 4.2k | `Rust` | Fast, native YouTube Music desktop app for Windows, macOS and Linux, … |
+| 5 | [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) | +565 | 35.4k | `Rust` | Professional Antigravity Account Manager & Switcher. One-click seamle… |
+| 6 | [microsoft/PowerToys](https://github.com/microsoft/PowerToys) | +403 | 142.0k | `C` | Microsoft PowerToys is a collection of utilities that supercharge pro… |
+| 7 | [FiloSottile/age](https://github.com/FiloSottile/age) | +283 | 24.9k | `Go` | A simple, modern and secure encryption tool (and Go library) with sma… |
+| 8 | [EchoMusicApp/Echo-Music](https://github.com/EchoMusicApp/Echo-Music) | +218 | 3.2k | `Kotlin` | A free, open-source YouTube Music client for Android. |
+| 9 | [duixcom/Duix-Avatar](https://github.com/duixcom/Duix-Avatar) | +203 | 16.7k | `C` | 🚀 Truly open-source AI avatar(digital human) toolkit for offline vide… |
+| 10 | [Lakr233/vphone-cli](https://github.com/Lakr233/vphone-cli) | +191 | 17.4k | `Swift` | Run a virtual iPhone on an Apple Silicon Mac. |
+| 11 | [youshen2/MeloX](https://github.com/youshen2/MeloX) | +129 | 708 | `Swift` | 专为 iOS 和 MacOS 原生开发的第三方网易云客户端，使用 SwiftUI 并基于液体玻璃设计，参考 iOS 26.6 / MacO… |
+| 12 | [d2lang/d2](https://github.com/d2lang/d2) | +91 | 26.1k | `Go` | D2 is a modern diagram scripting language that turns text to diagrams. |
+| 13 | [mautic/mautic](https://github.com/mautic/mautic) | +46 | 11.2k | `PHP` | Mautic: Open Source Marketing Automation Software. |
 | 14 | [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs) | +24 | 39.7k | `Ruby` | API Documentation Browser |
 | 15 | [vimeo/psalm](https://github.com/vimeo/psalm) | +12 | 5.9k | `PHP` | A PHP static analysis tool for finding errors and security vulnerabil… |
-| 16 | [wp-cli/wp-cli](https://github.com/wp-cli/wp-cli) | +7 | 5.2k | `PHP` | ⚙️ WP-CLI framework |
-| 17 | [DataDog/dd-trace-rb](https://github.com/DataDog/dd-trace-rb) | — | 420 | `Ruby` | Datadog's client library for Ruby |
-| 18 | [DataDog/dd-trace-php](https://github.com/DataDog/dd-trace-php) | — | 559 | `PHP` | Datadog PHP Clients |
+| 16 | [DataDog/dd-trace-rb](https://github.com/DataDog/dd-trace-rb) | — | 420 | `Ruby` | Datadog's client library for Ruby |
+| 17 | [DataDog/dd-trace-php](https://github.com/DataDog/dd-trace-php) | — | 559 | `PHP` | Datadog PHP Clients |
 
 ### DevOps / Infra
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [Infisical/infisical](https://github.com/Infisical/infisical) | +2408 | 33.4k | `TypeScript` | Infisical is the open-source platform for securing secrets, certifica… |
-| 2 | [aimod-cc/Agent2API](https://github.com/aimod-cc/Agent2API) | +496 | 3.5k | `Rust` | Local AI routing gateway with Agent client takeover — reuse existing … |
-| 3 | [traefik/traefik](https://github.com/traefik/traefik) | +232 | 66.1k | `Go` | The Cloud Native Application Proxy |
-| 4 | [HQarroum/docker-android](https://github.com/HQarroum/docker-android) | +221 | 8.0k | `Shell` | 🤖 A minimal and customizable Docker image running the Android emulato… |
-| 5 | [dockur/macos](https://github.com/dockur/macos) | +198 | 22.0k | `Shell` | macOS inside a Docker container. |
-| 6 | [k3s-io/k3s](https://github.com/k3s-io/k3s) | +144 | 34.7k | `Go` | Lightweight Kubernetes |
-| 7 | [netdata/netdata](https://github.com/netdata/netdata) | +137 | 81.8k | `Go` | Full-stack observability · Metrics · Logs · Traces · Flows · Topology… |
-| 8 | [mastodon/mastodon](https://github.com/mastodon/mastodon) | +132 | 50.7k | `Ruby` | Your self-hosted, globally interconnected microblogging community |
-| 9 | [NotHarshhaa/DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) | +73 | 5.7k | `Java` | 🚀 Real-world DevOps projects for aspiring engineers — Beginner to Adv… |
-| 10 | [traccar/traccar](https://github.com/traccar/traccar) | +71 | 8.3k | `Java` | Open source GPS tracking platform - self-hosted or managed, 200+ devi… |
-| 11 | [jez500/pricebuddy](https://github.com/jez500/pricebuddy) | +66 | 1.8k | `PHP` | A self hostable app that tracks prices and sends you notifications wh… |
-| 12 | [istio/istio](https://github.com/istio/istio) | +28 | 38.6k | `Go` | Connect, secure, control, and observe services. |
-| 13 | [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core) | +20 | 5.9k | `Ruby` | 🤖 Dependabot's core logic for creating update PRs. |
-| 14 | [ubicloud/ubicloud](https://github.com/ubicloud/ubicloud) | +20 | 12.5k | `Ruby` | Open source alternative to AWS. Elastic compute, block storage (non r… |
+| 1 | [Infisical/infisical](https://github.com/Infisical/infisical) | +2562 | 33.6k | `TypeScript` | Infisical is the open-source platform for securing secrets, certifica… |
+| 2 | [goharbor/harbor](https://github.com/goharbor/harbor) | +331 | 30.1k | `Go` | Harbor is a CNCF graduated open-source container registry to manage c… |
+| 3 | [helm/helm](https://github.com/helm/helm) | +289 | 30.8k | `Go` | The Kubernetes Package Manager |
+| 4 | [rancher/rancher](https://github.com/rancher/rancher) | +246 | 26.4k | `Go` | Complete container management platform |
+| 5 | [dockur/macos](https://github.com/dockur/macos) | +242 | 22.0k | `Shell` | macOS inside a Docker container. |
+| 6 | [traefik/traefik](https://github.com/traefik/traefik) | +230 | 66.1k | `Go` | The Cloud Native Application Proxy |
+| 7 | [fluxcd/flux2](https://github.com/fluxcd/flux2) | +228 | 8.8k | `Go` | Open and extensible continuous delivery solution for Kubernetes. Powe… |
+| 8 | [HQarroum/docker-android](https://github.com/HQarroum/docker-android) | +183 | 8.0k | `Shell` | 🤖 A minimal and customizable Docker image running the Android emulato… |
+| 9 | [k3s-io/k3s](https://github.com/k3s-io/k3s) | +141 | 34.7k | `Go` | Lightweight Kubernetes |
+| 10 | [derailed/k9s](https://github.com/derailed/k9s) | +137 | 35.3k | `Go` | 🐶 Kubernetes CLI To Manage Your Clusters In Style! |
+| 11 | [mastodon/mastodon](https://github.com/mastodon/mastodon) | +118 | 50.6k | `Ruby` | Your self-hosted, globally interconnected microblogging community |
+| 12 | [firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii) | +90 | 25.5k | `PHP` | Firefly III: a personal finances manager |
+| 13 | [NotHarshhaa/DevOps-Projects](https://github.com/NotHarshhaa/DevOps-Projects) | +80 | 5.7k | `Java` | 🚀 Real-world DevOps projects for aspiring engineers — Beginner to Adv… |
+| 14 | [meshery/meshery](https://github.com/meshery/meshery) | +75 | 12.5k | `Go` | Meshery, the cloud native manager |
+| 15 | [istio/istio](https://github.com/istio/istio) | +33 | 38.6k | `Go` | Connect, secure, control, and observe services. |
+| 16 | [quarkusio/quarkus](https://github.com/quarkusio/quarkus) | +23 | 16.0k | `Java` | Quarkus: Supersonic Subatomic Java. |
+| 17 | [dependabot/dependabot-core](https://github.com/dependabot/dependabot-core) | +18 | 5.9k | `Ruby` | 🤖 Dependabot's core logic for creating update PRs. |
 
 ### Database / Storage
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [coollabsio/coolify](https://github.com/coollabsio/coolify) | +676 | 68.1k | `PHP` | An open-source, self-hostable PaaS alternative to Vercel, Heroku & Ne… |
-| 2 | [duckdb/duckdb](https://github.com/duckdb/duckdb) | +339 | 43.9k | `C++` | DuckDB is a high-performance analytical database system |
-| 3 | [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | +152 | 17.2k | `Go` | MCP Toolbox for Databases is an open source MCP server for databases. |
+| 1 | [coollabsio/coolify](https://github.com/coollabsio/coolify) | +639 | 68.1k | `PHP` | An open-source, self-hostable PaaS alternative to Vercel, Heroku & Ne… |
+| 2 | [duckdb/duckdb](https://github.com/duckdb/duckdb) | +315 | 43.9k | `C++` | DuckDB is a high-performance analytical database system |
+| 3 | [googleapis/mcp-toolbox](https://github.com/googleapis/mcp-toolbox) | +160 | 17.2k | `Go` | MCP Toolbox for Databases is an open source MCP server for databases. |
 | 4 | [valkey-io/valkey](https://github.com/valkey-io/valkey) | +136 | 28.1k | `C` | A flexible distributed key-value database that is optimized for cachi… |
-| 5 | [discourse/discourse](https://github.com/discourse/discourse) | +51 | 48.2k | `Ruby` | A platform for community discussion. Free, open, simple. |
-| 6 | [cockroachdb/cockroach](https://github.com/cockroachdb/cockroach) | +31 | 32.7k | `Go` | CockroachDB — the cloud native, distributed SQL database designed for… |
-| 7 | [apache/cassandra](https://github.com/apache/cassandra) | +19 | 10.2k | `Java` | Open source transactional distributed database. Linear scalability an… |
-| 8 | [phpmyadmin/phpmyadmin](https://github.com/phpmyadmin/phpmyadmin) | +11 | 8.0k | `PHP` | A web interface for MySQL and MariaDB |
-| 9 | [groue/GRDB.swift](https://github.com/groue/GRDB.swift) | +9 | 8.8k | `Swift` | A toolkit for SQLite databases, with a focus on application developme… |
-| 10 | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | +8 | 1.0k | `PHP` | Free, open-source church management software for people, families, gr… |
-| 11 | [redis/redis](https://github.com/redis/redis) | — | 78.1k | `C` | For developers, who are building real-time data-driven applications, … |
+| 5 | [discourse/discourse](https://github.com/discourse/discourse) | +45 | 48.2k | `Ruby` | A platform for community discussion. Free, open, simple. |
+| 6 | [Dolibarr/dolibarr](https://github.com/Dolibarr/dolibarr) | +33 | 8.0k | `PHP` | Dolibarr ERP CRM is a modern software package to manage your company … |
+| 7 | [apache/cassandra](https://github.com/apache/cassandra) | +17 | 10.2k | `Java` | Open source transactional distributed database. Linear scalability an… |
+| 8 | [phpmyadmin/phpmyadmin](https://github.com/phpmyadmin/phpmyadmin) | +10 | 8.0k | `PHP` | A web interface for MySQL and MariaDB |
+| 9 | [ChurchCRM/CRM](https://github.com/ChurchCRM/CRM) | +6 | 1.0k | `PHP` | Free, open-source church management software for people, families, gr… |
+| 10 | [pgvector/pgvector](https://github.com/pgvector/pgvector) | — | 24.0k | `C` | Open-source vector similarity search for Postgres |
 
 ### Security
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | +2043 | 9.4k | `Python` | Autonomous Hacking Agent for Red Team |
-| 2 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | +1486 | 92.2k | `C++` | Bitcoin Core integration/staging tree |
-| 3 | [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) | +106 | 3.5k | `Go` | Open-source autonomous AI pentester (the open-source XBOW alternative… |
-| 4 | [m14r41/PentestingEverything](https://github.com/m14r41/PentestingEverything) | +103 | 2.5k | `TypeScript` | Complete Solution for VAPT/AppSec and Pentesting Guide: Web \| Mobile … |
-| 5 | [open-quantum-safe/liboqs](https://github.com/open-quantum-safe/liboqs) | +78 | 3.2k | `C` | C library for prototyping and experimenting with quantum-resistant cr… |
-| 6 | [MISP/MISP](https://github.com/MISP/MISP) | +42 | 6.8k | `PHP` | MISP (core software) - Open Source Threat Intelligence and Sharing Pl… |
+| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | +2642 | 10.4k | `Python` | Autonomous Hacking Agent for Red Team |
+| 2 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | +1541 | 92.3k | `C++` | Bitcoin Core integration/staging tree |
+| 3 | [rawfilejson/awesome-osint-arsenal](https://github.com/rawfilejson/awesome-osint-arsenal) | +186 | 4.6k | `Shell` | OSINT & recon toolkit // 100+ tools, one-command installer, SOCMINT, … |
+| 4 | [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) | +114 | 3.5k | `Go` | Open-source autonomous AI pentester (the open-source XBOW alternative… |
+| 5 | [maxgoedjen/secretive](https://github.com/maxgoedjen/secretive) | +92 | 9.7k | `Swift` | Protect your SSH keys with your Mac's Secure Enclave |
+| 6 | [digininja/DVWA](https://github.com/digininja/DVWA) | +44 | 14.2k | `PHP` | Damn Vulnerable Web Application (DVWA) |
+| 7 | [MISP/MISP](https://github.com/MISP/MISP) | +43 | 6.8k | `PHP` | MISP (core software) - Open Source Threat Intelligence and Sharing Pl… |
+| 8 | [google/oss-fuzz](https://github.com/google/oss-fuzz) | +24 | 13.0k | `Shell` | OSS-Fuzz - continuous fuzzing for open source software. |
 
 ### Data / Analytics
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next) | +676 | 3.4k | `Kotlin` | A feature-rich Shizuku fork with improved setup, reliability, UI, and… |
-| 2 | [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) | +338 | 62.6k | `Shell` | A black hole for Internet advertisements |
-| 3 | [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) | +270 | 12.9k | `C++` | A multi core friendly rigid body physics and collision detection libr… |
-| 4 | [SethRobinson/Patchy](https://github.com/SethRobinson/Patchy) | +169 | 1.3k | `C++` | Open-source image editor focused on PSD compatibility and workflows f… |
-| 5 | [nextcloud/server](https://github.com/nextcloud/server) | +94 | 37.8k | `PHP` | ☁️ Nextcloud server, a safe home for all your data |
-| 6 | [kestra-io/kestra](https://github.com/kestra-io/kestra) | +87 | 30.5k | `Java` | Orchestrate everything, everywhere. The open-source control plane for… |
-| 7 | [aureuserp/aureuserp](https://github.com/aureuserp/aureuserp) | +80 | 12.4k | `PHP` | Free and Open Source ERP software |
-| 8 | [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask) | +15 | 22.3k | `Ruby` | 🍻 Default casks (upstream binary packages) for the package manager fo… |
-| 9 | [citation-style-language/styles](https://github.com/citation-style-language/styles) | +3 | 3.9k | `Ruby` | Official repository for Citation Style Language (CSL) citation styles. |
+| 1 | [rushiranpise/Shizuku-Next](https://github.com/rushiranpise/Shizuku-Next) | +730 | 3.5k | `Kotlin` | A feature-rich Shizuku fork with improved setup, reliability, UI, and… |
+| 2 | [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) | +351 | 62.7k | `Shell` | A black hole for Internet advertisements |
+| 3 | [nextcloud/server](https://github.com/nextcloud/server) | +96 | 37.8k | `PHP` | ☁️ Nextcloud server, a safe home for all your data |
+| 4 | [kestra-io/kestra](https://github.com/kestra-io/kestra) | +77 | 30.5k | `Java` | Orchestrate everything, everywhere. The open-source control plane for… |
+| 5 | [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask) | +16 | 22.3k | `Ruby` | 🍻 Default casks (upstream binary packages) for the package manager fo… |
+| 6 | [citation-style-language/styles](https://github.com/citation-style-language/styles) | +4 | 3.9k | `Ruby` | Official repository for Citation Style Language (CSL) citation styles. |
+| 7 | [bioconda/bioconda-recipes](https://github.com/bioconda/bioconda-recipes) | +3 | 1.9k | `Shell` | Conda recipes for the bioconda channel. |
 
 ### Mobile
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | +1672 | 134.2k | `Rust` | An open-source remote desktop application designed for self-hosting, … |
-| 2 | [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) | +934 | 29.4k | `Go` | A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u… |
-| 3 | [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) | +821 | 3.3k | `Kotlin` | Made for listening, not logging in. Levyra is an open-source music pl… |
-| 4 | [NihilDigit/piko](https://github.com/NihilDigit/piko) | +449 | 1.7k | `Kotlin` | 优雅、易用、高性能的 PikPak 客户端 \| An elegant, easy-to-use, high-performance Pik… |
-| 5 | [momenbasel/PureMac](https://github.com/momenbasel/PureMac) | +342 | 8.4k | `Swift` | Free, open-source macOS cleaner. CleanMyMac alternative with zero tel… |
-| 6 | [MorpheApp/morphe-manager](https://github.com/MorpheApp/morphe-manager) | +286 | 11.4k | `Kotlin` | Morphe app patcher for Android |
-| 7 | [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | +255 | 41.3k | `Java` | A libre lightweight streaming front-end for Android. |
-| 8 | [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app) | +254 | 742 | `Rust` | Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux an… |
-| 9 | [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) | +209 | 5.5k | `Java` | Morphe Patches |
-| 10 | [InterceptSuite/ProxyBridge](https://github.com/InterceptSuite/ProxyBridge) | +199 | 7.7k | `C` | Proxy Client to force proxy to any Windows, MacOS, Linux, Android & i… |
-| 11 | [throneproj/ThroneForAndroid](https://github.com/throneproj/ThroneForAndroid) | +178 | 1.3k | `Kotlin` | Android GUI proxy utility (Empowered by sing-box) |
-| 12 | [steipete/CodexBar](https://github.com/steipete/CodexBar) | +165 | 23.7k | `Swift` | Show usage stats for OpenAI Codex and Claude Code, without having to … |
-| 13 | [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android) | +123 | 30.6k | `Java` | Telegram for Android source |
-| 14 | [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS) | +101 | 9.6k | `Swift` | Telegram-iOS |
-| 15 | [microg/GmsCore](https://github.com/microg/GmsCore) | +86 | 15.7k | `Java` | Free implementation of Play Services |
-| 16 | [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) | +85 | 701 | `Kotlin` | Turn a private Telegram channel into your personal cloud drive. Andro… |
-| 17 | [exteraSquad/exteraGram](https://github.com/exteraSquad/exteraGram) | +84 | 2.0k | `Java` | Telegram client based on Android sources with new features |
-| 18 | [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat) | +82 | 37.3k | `Swift` | bluetooth mesh chat, IRC vibes |
-| 19 | [swiftlang/swift](https://github.com/swiftlang/swift) | +63 | 70.7k | `Swift` | The Swift Programming Language |
-| 20 | [kaishi00/hermes-conduit](https://github.com/kaishi00/hermes-conduit) | +63 | 811 | `Swift` | Conduit — native SwiftUI iOS client for Hermes Agent |
-| 21 | [termux/termux-packages](https://github.com/termux/termux-packages) | +52 | 17.5k | `Shell` | A package build system for Termux. |
-| 22 | [termux/termux-api](https://github.com/termux/termux-api) | +51 | 4.8k | `Java` | Termux add-on app which exposes device functionality as API to comman… |
-| 23 | [libgdx/libgdx](https://github.com/libgdx/libgdx) | +45 | 25.6k | `Java` | Desktop/Android/HTML5/iOS Java game development framework |
-| 24 | [DataDog/dd-sdk-ios](https://github.com/DataDog/dd-sdk-ios) | +2 | 292 | `Swift` | Datadog SDK for iOS - Swift and Objective-C. |
+| 1 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | +1608 | 134.4k | `Rust` | An open-source remote desktop application designed for self-hosting, … |
+| 2 | [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid) | +1459 | 2.4k | `Kotlin` | Turn an old Android phone into a home server: SSH, web hosting, Jelly… |
+| 3 | [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) | +1004 | 29.6k | `Go` | A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u… |
+| 4 | [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) | +731 | 3.6k | `Kotlin` | Made for listening, not logging in. Levyra is an open-source music pl… |
+| 5 | [NihilDigit/piko](https://github.com/NihilDigit/piko) | +540 | 1.8k | `Kotlin` | 优雅、易用、高性能的 PikPak 客户端 \| An elegant, easy-to-use, high-performance Pik… |
+| 6 | [justshivv/Opentune](https://github.com/justshivv/Opentune) | +400 | 1.0k | `Kotlin` | A free, open-source Android music app with no ads, synced lyrics, bac… |
+| 7 | [momenbasel/PureMac](https://github.com/momenbasel/PureMac) | +358 | 8.4k | `Swift` | Free, open-source macOS cleaner. CleanMyMac alternative with zero tel… |
+| 8 | [xiaojieonly/Ehviewer_CN_SXJ](https://github.com/xiaojieonly/Ehviewer_CN_SXJ) | +325 | 30.2k | `C` | ehviewer，用爱发电，快乐前行 |
+| 9 | [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app) | +291 | 888 | `Rust` | Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux an… |
+| 10 | [pppscn/SmsForwarder](https://github.com/pppscn/SmsForwarder) | +231 | 29.4k | `Kotlin` | 短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群… |
+| 11 | [MorpheApp/morphe-patches](https://github.com/MorpheApp/morphe-patches) | +200 | 5.5k | `Java` | Morphe Patches |
+| 12 | [throneproj/ThroneForAndroid](https://github.com/throneproj/ThroneForAndroid) | +152 | 1.3k | `Kotlin` | Android GUI proxy utility (Empowered by sing-box) |
+| 13 | [TelegramMessenger/Telegram-Android](https://github.com/TelegramMessenger/Telegram-Android) | +125 | 30.6k | `Java` | Telegram for Android source |
+| 14 | [TelegramMessenger/Telegram-iOS](https://github.com/TelegramMessenger/Telegram-iOS) | +105 | 9.6k | `Swift` | Telegram-iOS |
+| 15 | [vsouza/awesome-ios](https://github.com/vsouza/awesome-ios) | +99 | 54.3k | `Swift` | A curated list of awesome iOS ecosystem, including Objective-C and Sw… |
+| 16 | [mobile-dev-inc/Maestro](https://github.com/mobile-dev-inc/Maestro) | +94 | 16.7k | `Kotlin` | Painless E2E Automation for Mobile and Web |
+| 17 | [google/comprehensive-rust](https://github.com/google/comprehensive-rust) | +93 | 33.7k | `Rust` | This is the Rust course used by the Android team at Google. It provid… |
+| 18 | [researchxxl/syncthing-android](https://github.com/researchxxl/syncthing-android) | +91 | 3.6k | `Java` | Syncthing-Fork - A Syncthing Wrapper for Android. |
+| 19 | [Mahmud0808/TeleDrive](https://github.com/Mahmud0808/TeleDrive) | +85 | 714 | `Kotlin` | Turn a private Telegram channel into your personal cloud drive. Andro… |
+| 20 | [beemdevelopment/Aegis](https://github.com/beemdevelopment/Aegis) | +84 | 13.8k | `Java` | A free, secure and open source app for Android to manage your 2-step … |
+| 21 | [permissionlesstech/bitchat](https://github.com/permissionlesstech/bitchat) | +81 | 37.3k | `Swift` | bluetooth mesh chat, IRC vibes |
+| 22 | [kaishi00/hermes-conduit](https://github.com/kaishi00/hermes-conduit) | +64 | 820 | `Swift` | Conduit — native SwiftUI iOS client for Hermes Agent |
+| 23 | [SysAdminDoc/HushGram](https://github.com/SysAdminDoc/HushGram) | +62 | 600 | `Java` | HushGram v0.0.24: Morphe patches for Instagram that hide ads, suggest… |
+| 24 | [InfinityLoop1308/PipePipe](https://github.com/InfinityLoop1308/PipePipe) | +62 | 7.4k | `Shell` | An open-source Android app to let you browse YouTube and other servic… |
+| 25 | [termux/termux-api](https://github.com/termux/termux-api) | +54 | 4.8k | `Java` | Termux add-on app which exposes device functionality as API to comman… |
 
 ### Game / Graphics
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) | +3384 | 6.5k | `Rust` | programmatic video rendering framework that is actually fast |
-| 2 | [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame) | +1874 | 5.9k | `TypeScript` | The open-source studio for making games with AI. Your own one-person … |
-| 3 | [LootJunkieAzza/NVForever](https://github.com/LootJunkieAzza/NVForever) | +150 | 404 | `Rust` | NVForever Rebuilt New Vegas Game Engine in Rust |
-| 4 | [forem/forem](https://github.com/forem/forem) | +8 | 22.8k | `Ruby` | For empowering community 🌱 |
-| 5 | [effekseer/Effekseer](https://github.com/effekseer/Effekseer) | — | 2.5k | `C` | — |
+| 1 | [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D) | +160 | 5.2k | `C++` | A high performance, editable terrain system for Godot 4. |
+| 2 | [LootJunkieAzza/NVForever](https://github.com/LootJunkieAzza/NVForever) | +135 | 411 | `Rust` | NVForever Rebuilt New Vegas Game Engine in Rust |
+| 3 | [f3d-app/f3d](https://github.com/f3d-app/f3d) | +49 | 5.2k | `C++` | Fast and minimalist 3D viewer. |
+| 4 | [forem/forem](https://github.com/forem/forem) | +7 | 22.8k | `Ruby` | For empowering community 🌱 |
+| 5 | [bmdhacks/malisx2](https://github.com/bmdhacks/malisx2) | — | 274 | `C` | Vulkan driver for Arm Mali v7, v9 and v11 on the stock kbase kernel d… |
+| 6 | [effekseer/Effekseer](https://github.com/effekseer/Effekseer) | — | 2.5k | `C` | — |
 
 ### Learning Resource
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | +7273 | 137.9k | — | A collection of DESIGN.md files analysis by popular brand design syst… |
-| 2 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | +1536 | 198.6k | `Go` | A curated list of awesome Go frameworks, libraries and software |
-| 3 | [iptv-org/iptv](https://github.com/iptv-org/iptv) | +1200 | 146.3k | `TypeScript` | Collection of publicly available IPTV channels from all over the world |
-| 4 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | +567 | 120.5k | `Swift` |  This project is dedicated to collecting high-quality macOS software… |
-| 5 | [croffasia/itsaplan](https://github.com/croffasia/itsaplan) | +460 | 3.3k | `TypeScript` | ⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Proj… |
-| 6 | [fluxerapp/fluxer](https://github.com/fluxerapp/fluxer) | +254 | 11.5k | `TypeScript` | A free and open source instant messaging and VoIP chat app built for … |
-| 7 | [grokability/snipe-it](https://github.com/grokability/snipe-it) | +57 | 15.4k | `PHP` | A free open source IT asset/license management system |
-| 8 | [ChrisMack32/Locus](https://github.com/ChrisMack32/Locus) | +48 | 750 | `Swift` | Free open-source iPhone location teleport (MIT) |
-| 9 | [freescout-help-desk/freescout](https://github.com/freescout-help-desk/freescout) | +15 | 4.7k | `PHP` | FreeScout — Free self-hosted help desk & shared mailbox (Zendesk / He… |
-| 10 | [bol-van/zapret2](https://github.com/bol-van/zapret2) | — | 6.7k | `C` | anti-dpi software |
-| 11 | [LiberNT/LiberNT](https://github.com/LiberNT/LiberNT) | — | 2.8k | `C` | A free Windows-compatible Operating System |
+| 1 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | +7360 | 138.5k | — | A collection of DESIGN.md files analysis by popular brand design syst… |
+| 2 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | +1584 | 198.8k | `Go` | A curated list of awesome Go frameworks, libraries and software |
+| 3 | [iptv-org/iptv](https://github.com/iptv-org/iptv) | +995 | 146.4k | `TypeScript` | Collection of publicly available IPTV channels from all over the world |
+| 4 | [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) | +560 | 120.6k | `Swift` |  This project is dedicated to collecting high-quality macOS software… |
+| 5 | [croffasia/itsaplan](https://github.com/croffasia/itsaplan) | +463 | 3.3k | `TypeScript` | ⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Proj… |
+| 6 | [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | +411 | 79.3k | `Java` | Free and Open Source, Distributed, RESTful Search Engine |
+| 7 | [bol-van/zapret2](https://github.com/bol-van/zapret2) | +207 | 6.7k | `C` | anti-dpi software |
+| 8 | [opf/openproject](https://github.com/opf/openproject) | +206 | 18.1k | `Ruby` | OpenProject is the leading open source project management software fo… |
+| 9 | [official-stockfish/Stockfish](https://github.com/official-stockfish/Stockfish) | +125 | 17.7k | `C++` | A free and strong UCI chess engine |
+| 10 | [unopim/unopim](https://github.com/unopim/unopim) | +80 | 11.2k | `PHP` | Open source Product Information Management (PIM) and Digital Asset Ma… |
+| 11 | [is-a-dev/register](https://github.com/is-a-dev/register) | +74 | 12.0k | `JavaScript` | Grab your own sweet-looking '.is-a.dev' subdomain. |
+| 12 | [grokability/snipe-it](https://github.com/grokability/snipe-it) | +61 | 15.4k | `PHP` | A free open source IT asset/license management system |
+| 13 | [ChrisMack32/Locus](https://github.com/ChrisMack32/Locus) | +47 | 753 | `Swift` | Free open-source iPhone location teleport (MIT) |
+| 14 | [LiberNT/LiberNT](https://github.com/LiberNT/LiberNT) | — | 2.8k | `C` | A free Windows-compatible Operating System |
 
 ### Other
 
 | Rank | Repository | +Week | Total | Language | Description |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 1 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | +2300 | 22.4k | `Python` | — |
-| 2 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | +1879 | 4.8k | `C++` | Local inference engine optimized for NVIDIA Blackwell |
-| 3 | [cursor/plugins](https://github.com/cursor/plugins) | +1782 | 22.7k | `TypeScript` | Cursor plugin specification and official plugins |
-| 4 | [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) | +1596 | 5.3k | `Kotlin` | A modern, cool, sleek music player. made with <3 |
-| 5 | [tailscale/tailcat](https://github.com/tailscale/tailcat) | +1174 | 12.4k | `Go` | like netcat, but over Tailscale's data plane, without Tailscale's con… |
-| 6 | [anthropics/formal-math](https://github.com/anthropics/formal-math) | +804 | 2.3k | `Lean` | — |
-| 7 | [omacom/omarchy](https://github.com/omacom/omarchy) | +476 | 48.3k | `Shell` | Beautiful, Modern & Opinionated Linux |
-| 8 | [hotyue/IP-Sentinel](https://github.com/hotyue/IP-Sentinel) | +417 | 2.6k | `Shell` | IP-Sentinel 是一款轻量化、模块化的分布式 VPS 资产养护系统，通过地理位置信号锚定与高拟真本土流量注入，精准解决 IP 定位… |
-| 9 | [cloudflare/workerd](https://github.com/cloudflare/workerd) | +396 | 9.7k | `C++` | The JavaScript / Wasm runtime that powers Cloudflare Workers |
-| 10 | [throneproj/Throne](https://github.com/throneproj/Throne) | +385 | 8.8k | `C++` | Cross-platform GUI proxy utility (Empowered by sing-box) |
-| 11 | [N3urda/hongguoTV](https://github.com/N3urda/hongguoTV) | +384 | 2.4k | `Kotlin` | 安卓 TV 红果短剧客户端 |
-| 12 | [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | +284 | 9.4k | `C++` | Mesh optimization library that makes meshes smaller and faster to ren… |
-| 13 | [meta/zstd](https://github.com/meta/zstd) | +140 | 28.6k | `C` | Zstandard - Fast real-time compression algorithm |
-| 14 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | +117 | 112.0k | `Go` | TypeScript is a superset of JavaScript that compiles to clean JavaScr… |
-| 15 | [WhiskeySockets/Baileys](https://github.com/WhiskeySockets/Baileys) | +112 | 11.9k | `TypeScript` | Socket-based TS/JavaScript API for WhatsApp Web |
-| 16 | [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) | +111 | 30.5k | `Swift` | Move and resize windows on macOS with keyboard shortcuts and snap are… |
-| 17 | [IceWhaleTech/ZimaOS](https://github.com/IceWhaleTech/ZimaOS) | +91 | 3.2k | `Shell` | A Simplified, Focused and Open NAS OS_ |
-| 18 | [apache/kafka](https://github.com/apache/kafka) | +87 | 34.5k | `Java` | Apache Kafka - A distributed event streaming platform |
-| 19 | [crimera/piko](https://github.com/crimera/piko) | +83 | 6.3k | `Java` | morphe patches for twitter and instagram |
-| 20 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | +78 | 209 | `Swift` | — |
-| 21 | [eslint/eslint](https://github.com/eslint/eslint) | +71 | 27.7k | `JavaScript` | Find and fix problems in your JavaScript code. |
-| 22 | [ValveSoftware/source-sdk-2013](https://github.com/ValveSoftware/source-sdk-2013) | +58 | 10.2k | `C++` | The 2013 edition of the Source SDK |
-| 23 | [madler/zlib](https://github.com/madler/zlib) | +52 | 7.4k | `C` | A massively spiffy yet delicately unobtrusive compression library. |
-| 24 | [ruby/ruby](https://github.com/ruby/ruby) | +35 | 23.9k | `Ruby` | The Ruby Programming Language |
-| 25 | [deepseek-ai/FlashMLA](https://github.com/deepseek-ai/FlashMLA) | +32 | 13.4k | `C++` | FlashMLA: Efficient Multi-head Latent Attention Kernels |
+| 1 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | +2660 | 22.8k | `Python` | — |
+| 2 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | +2308 | 5.5k | `C++` | Local inference engine optimized for NVIDIA Blackwell |
+| 3 | [realidkroo/Mochy-Music](https://github.com/realidkroo/Mochy-Music) | +2031 | 5.8k | `Kotlin` | A modern, cool, sleek music player. made with <3 |
+| 4 | [cursor/plugins](https://github.com/cursor/plugins) | +1758 | 23.0k | `TypeScript` | Cursor plugin specification and official plugins |
+| 5 | [syncthing/syncthing](https://github.com/syncthing/syncthing) | +464 | 91.6k | `Go` | Open Source Continuous File Synchronization |
+| 6 | [omacom/omarchy](https://github.com/omacom/omarchy) | +456 | 48.4k | `Shell` | Beautiful, Modern & Opinionated Linux |
+| 7 | [cloudflare/workerd](https://github.com/cloudflare/workerd) | +396 | 9.7k | `C++` | The JavaScript / Wasm runtime that powers Cloudflare Workers |
+| 8 | [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | +366 | 9.4k | `C++` | Mesh optimization library that makes meshes smaller and faster to ren… |
+| 9 | [throneproj/Throne](https://github.com/throneproj/Throne) | +355 | 8.8k | `C++` | Cross-platform GUI proxy utility (Empowered by sing-box) |
+| 10 | [grafana/loki](https://github.com/grafana/loki) | +334 | 29.6k | `Go` | Like Prometheus, but for logs. |
+| 11 | [hotyue/IP-Sentinel](https://github.com/hotyue/IP-Sentinel) | +286 | 2.6k | `Shell` | IP-Sentinel 是一款轻量化、模块化的分布式 VPS 资产养护系统，通过地理位置信号锚定与高拟真本土流量注入，精准解决 IP 定位… |
+| 12 | [astral-sh/ty](https://github.com/astral-sh/ty) | +256 | 20.6k | `Python` | An extremely fast Python type checker and language server, written in… |
+| 13 | [guoyue2010/lxmusic-](https://github.com/guoyue2010/lxmusic-) | +201 | 7.5k | `JavaScript` | lxmusic(洛雪音乐)全网最新最全音源 |
+| 14 | [meta/zstd](https://github.com/meta/zstd) | +137 | 28.6k | `C` | Zstandard - Fast real-time compression algorithm |
+| 15 | [openwrt/openwrt](https://github.com/openwrt/openwrt) | +126 | 29.6k | `C` | This repository is a mirror of https://git.openwrt.org/openwrt/openwr… |
+| 16 | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | +122 | 112.0k | `Go` | TypeScript is a superset of JavaScript that compiles to clean JavaScr… |
+| 17 | [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle) | +112 | 30.5k | `Swift` | Move and resize windows on macOS with keyboard shortcuts and snap are… |
+| 18 | [apache/kafka](https://github.com/apache/kafka) | +88 | 34.5k | `Java` | Apache Kafka - A distributed event streaming platform |
+| 19 | [TelegramMessenger/telegram-macos](https://github.com/TelegramMessenger/telegram-macos) | +78 | 211 | `Swift` | — |
+| 20 | [lizhipay/acg-faka](https://github.com/lizhipay/acg-faka) | +63 | 6.1k | `PHP` | 个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡 |
+| 21 | [chartjs/Chart.js](https://github.com/chartjs/Chart.js) | +38 | 67.9k | `JavaScript` | Simple HTML5 Charts using the <canvas> tag |
+| 22 | [openemr/openemr](https://github.com/openemr/openemr) | +38 | 5.7k | `PHP` | The most popular open source electronic health records and medical pr… |
+| 23 | [ruby/ruby](https://github.com/ruby/ruby) | +32 | 23.9k | `Ruby` | The Ruby Programming Language |
+| 24 | [github-linguist/linguist](https://github.com/github-linguist/linguist) | +23 | 13.8k | `Ruby` | Language Savant. If your repository's language is being reported inco… |
+| 25 | [jekyll/jekyll](https://github.com/jekyll/jekyll) | +21 | 51.8k | `Ruby` | 🌐 Jekyll is a blog-aware static site generator in Ruby |
 
 ## About / Caveats
 
